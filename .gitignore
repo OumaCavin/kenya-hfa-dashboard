@@ -20,6 +20,8 @@ data/*
 !data/sample_infrastructure.csv
 !data/sample_basic_amenities.csv
 !data/sample_infection_prevention.csv
+!data/sample_level_of_care.csv
+!data/sample_hr_facilities.csv
 
 # Logs
 *.log

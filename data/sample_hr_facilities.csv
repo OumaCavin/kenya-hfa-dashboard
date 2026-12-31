@@ -1,0 +1,1356 @@
+# Human Resource for Health Sample Data for Kenya HFA Dashboard
+# Author: Cavin Otieno
+# Synthetic sample data generated for demonstration purposes
+# rate_per_10k = health workers per 10,000 population of the county
+
+county,cadre_category,facility_level,staff_count,rate_per_10k,vacancy_rate,standards_compliance,staffing_gap,filled_positions,required_positions,vacant_positions
+Bomet,medical_officers,level_2,3,0.0,0.0,89.3,0,3,3,0
+Bomet,nursing,level_2,12,0.1,8.3,89.7,1,11,12,1
+Bomet,clinical_officers,level_2,3,0.0,0.0,85.7,0,3,3,0
+Bomet,pharmacists,level_2,1,0.0,0.0,88.9,0,1,1,0
+Bomet,laboratory,level_2,1,0.0,50.0,66.0,1,1,2,1
+Bomet,radiology,level_2,1,0.0,0.0,71.2,0,1,1,0
+Bomet,medical_officers,level_3,4,0.0,20.0,88.8,1,4,5,1
+Bomet,nursing,level_3,31,0.3,6.1,95.4,2,31,33,2
+Bomet,clinical_officers,level_3,7,0.1,12.5,93.2,1,7,8,1
+Bomet,pharmacists,level_3,1,0.0,50.0,69.7,1,1,2,1
+Bomet,laboratory,level_3,3,0.0,25.0,70.3,1,3,4,1
+Bomet,radiology,level_3,3,0.0,0.0,85.5,0,3,3,0
+Bomet,medical_officers,level_4,8,0.1,27.3,76.2,3,8,11,3
+Bomet,nursing,level_4,54,0.6,16.4,78.2,10,51,61,10
+Bomet,clinical_officers,level_4,11,0.1,31.2,66.5,5,11,16,5
+Bomet,pharmacists,level_4,4,0.0,20.0,82.0,1,4,5,1
+Bomet,laboratory,level_4,7,0.1,30.0,62.0,3,7,10,3
+Bomet,radiology,level_4,5,0.1,28.6,72.2,2,5,7,2
+Bomet,medical_officers,level_5,21,0.2,8.7,83.7,2,21,23,2
+Bomet,nursing,level_5,55,0.6,37.8,60.6,34,56,90,34
+Bomet,clinical_officers,level_5,32,0.4,6.1,97.7,2,31,33,2
+Bomet,pharmacists,level_5,8,0.1,12.5,84.9,1,7,8,1
+Bomet,laboratory,level_5,12,0.1,26.7,71.4,4,11,15,4
+Bomet,radiology,level_5,14,0.2,0.0,97.1,0,13,13,0
+Bomet,medical_officers,level_6,35,0.4,2.9,92.5,1,33,34,1
+Bomet,nursing,level_6,262,2.9,4.3,100.0,11,242,253,11
+Bomet,clinical_officers,level_6,51,0.6,11.3,84.5,6,47,53,6
+Bomet,pharmacists,level_6,16,0.2,25.0,69.2,5,15,20,5
+Bomet,laboratory,level_6,28,0.3,22.9,73.0,8,27,35,8
+Bomet,radiology,level_6,17,0.2,30.8,70.8,8,18,26,8
+Bungoma,medical_officers,level_2,2,0.0,33.3,74.8,1,2,3,1
+Bungoma,nursing,level_2,16,0.1,20.0,83.8,4,16,20,4
+Bungoma,clinical_officers,level_2,4,0.0,20.0,85.6,1,4,5,1
+Bungoma,pharmacists,level_2,1,0.0,50.0,54.4,1,1,2,1
+Bungoma,laboratory,level_2,2,0.0,33.3,79.8,1,2,3,1
+Bungoma,radiology,level_2,2,0.0,0.0,73.4,0,2,2,0
+Bungoma,medical_officers,level_3,5,0.0,28.6,76.4,2,5,7,2
+Bungoma,nursing,level_3,22,0.1,34.3,65.4,12,23,35,12
+Bungoma,clinical_officers,level_3,8,0.0,30.0,75.4,3,7,10,3
+Bungoma,pharmacists,level_3,2,0.0,33.3,65.7,1,2,3,1
+Bungoma,laboratory,level_3,4,0.0,20.0,78.3,1,4,5,1
+Bungoma,radiology,level_3,3,0.0,25.0,81.8,1,3,4,1
+Bungoma,medical_officers,level_4,10,0.1,9.1,97.9,1,10,11,1
+Bungoma,nursing,level_4,58,0.3,22.9,71.7,16,54,70,16
+Bungoma,clinical_officers,level_4,15,0.1,16.7,82.1,3,15,18,3
+Bungoma,pharmacists,level_4,6,0.0,14.3,81.2,1,6,7,1
+Bungoma,laboratory,level_4,7,0.0,30.0,64.9,3,7,10,3
+Bungoma,radiology,level_4,5,0.0,37.5,59.4,3,5,8,3
+Bungoma,medical_officers,level_5,20,0.1,4.3,94.8,1,22,23,1
+Bungoma,nursing,level_5,98,0.6,15.3,86.3,18,100,118,18
+Bungoma,clinical_officers,level_5,27,0.2,36.2,60.0,17,30,47,17
+Bungoma,pharmacists,level_5,11,0.1,8.3,88.2,1,11,12,1
+Bungoma,laboratory,level_5,12,0.1,18.8,82.3,3,13,16,3
+Bungoma,radiology,level_5,7,0.0,33.3,68.9,4,8,12,4
+Bungoma,medical_officers,level_6,44,0.3,4.4,97.7,2,43,45,2
+Bungoma,nursing,level_6,191,1.1,29.6,65.3,80,190,270,80
+Bungoma,clinical_officers,level_6,71,0.4,10.8,84.6,8,66,74,8
+Bungoma,pharmacists,level_6,22,0.1,0.0,99.0,0,22,22,0
+Bungoma,laboratory,level_6,28,0.2,9.4,89.6,3,29,32,3
+Bungoma,radiology,level_6,22,0.1,25.0,74.1,8,24,32,8
+Busia,medical_officers,level_2,2,0.0,0.0,84.8,0,2,2,0
+Busia,nursing,level_2,8,0.1,18.2,88.0,2,9,11,2
+Busia,clinical_officers,level_2,3,0.0,25.0,84.2,1,3,4,1
+Busia,pharmacists,level_2,1,0.0,0.0,59.3,0,1,1,0
+Busia,laboratory,level_2,1,0.0,50.0,65.9,1,1,2,1
+Busia,radiology,level_2,1,0.0,50.0,62.5,1,1,2,1
+Busia,medical_officers,level_3,3,0.0,40.0,70.6,2,3,5,2
+Busia,nursing,level_3,19,0.2,18.2,78.4,4,18,22,4
+Busia,clinical_officers,level_3,5,0.1,28.6,69.3,2,5,7,2
+Busia,pharmacists,level_3,2,0.0,0.0,81.0,0,2,2,0
+Busia,laboratory,level_3,2,0.0,33.3,54.6,1,2,3,1
+Busia,radiology,level_3,2,0.0,33.3,84.2,1,2,3,1
+Busia,medical_officers,level_4,5,0.1,37.5,67.7,3,5,8,3
+Busia,nursing,level_4,44,0.5,21.4,73.1,12,44,56,12
+Busia,clinical_officers,level_4,10,0.1,15.4,81.1,2,11,13,2
+Busia,pharmacists,level_4,4,0.0,20.0,87.6,1,4,5,1
+Busia,laboratory,level_4,5,0.1,28.6,71.3,2,5,7,2
+Busia,radiology,level_4,5,0.1,16.7,91.5,1,5,6,1
+Busia,medical_officers,level_5,22,0.2,4.5,94.3,1,21,22,1
+Busia,nursing,level_5,76,0.9,15.1,83.7,13,73,86,13
+Busia,clinical_officers,level_5,19,0.2,35.7,60.3,10,18,28,10
+Busia,pharmacists,level_5,7,0.1,40.0,62.5,4,6,10,4
+Busia,laboratory,level_5,14,0.2,22.2,81.8,4,14,18,4
+Busia,radiology,level_5,10,0.1,23.1,75.3,3,10,13,3
+Busia,medical_officers,level_6,33,0.4,17.5,84.8,7,33,40,7
+Busia,nursing,level_6,120,1.3,33.8,67.6,68,133,201,68
+Busia,clinical_officers,level_6,49,0.6,17.5,76.5,10,47,57,10
+Busia,pharmacists,level_6,12,0.1,35.3,63.4,6,11,17,6
+Busia,laboratory,level_6,21,0.2,34.4,64.9,11,21,32,11
+Busia,radiology,level_6,19,0.2,16.7,87.2,4,20,24,4
+Eldoret,medical_officers,level_2,1,0.0,0.0,64.6,0,1,1,0
+Eldoret,nursing,level_2,4,0.1,42.9,53.3,3,4,7,3
+Eldoret,clinical_officers,level_2,1,0.0,50.0,59.5,1,1,2,1
+Eldoret,pharmacists,level_2,1,0.0,0.0,62.7,0,1,1,0
+Eldoret,laboratory,level_2,1,0.0,0.0,65.5,0,1,1,0
+Eldoret,radiology,level_2,1,0.0,0.0,60.5,0,1,1,0
+Eldoret,medical_officers,level_3,3,0.0,25.0,82.6,1,3,4,1
+Eldoret,nursing,level_3,17,0.2,15.8,82.9,3,16,19,3
+Eldoret,clinical_officers,level_3,3,0.0,40.0,69.6,2,3,5,2
+Eldoret,pharmacists,level_3,2,0.0,0.0,82.0,0,2,2,0
+Eldoret,laboratory,level_3,1,0.0,50.0,63.9,1,1,2,1
+Eldoret,radiology,level_3,1,0.0,50.0,77.2,1,1,2,1
+Eldoret,medical_officers,level_4,3,0.0,40.0,60.9,2,3,5,2
+Eldoret,nursing,level_4,37,0.5,2.4,96.2,1,40,41,1
+Eldoret,clinical_officers,level_4,8,0.1,25.0,77.4,3,9,12,3
+Eldoret,pharmacists,level_4,2,0.0,0.0,74.5,0,2,2,0
+Eldoret,laboratory,level_4,2,0.0,50.0,62.7,2,2,4,2
+Eldoret,radiology,level_4,2,0.0,33.3,78.8,1,2,3,1
+Eldoret,medical_officers,level_5,12,0.1,21.4,70.5,3,11,14,3
+Eldoret,nursing,level_5,58,0.7,27.0,76.4,20,54,74,20
+Eldoret,clinical_officers,level_5,20,0.2,4.5,94.6,1,21,22,1
+Eldoret,pharmacists,level_5,5,0.1,28.6,68.7,2,5,7,2
+Eldoret,laboratory,level_5,6,0.1,25.0,70.8,2,6,8,2
+Eldoret,radiology,level_5,6,0.1,0.0,91.1,0,6,6,0
+Eldoret,medical_officers,level_6,17,0.2,21.7,78.2,5,18,23,5
+Eldoret,nursing,level_6,117,1.5,24.8,70.8,38,115,153,38
+Eldoret,clinical_officers,level_6,32,0.4,29.5,72.3,13,31,44,13
+Eldoret,pharmacists,level_6,7,0.1,36.4,60.4,4,7,11,4
+Eldoret,laboratory,level_6,18,0.2,13.0,82.6,3,20,23,3
+Eldoret,radiology,level_6,11,0.1,33.3,67.0,6,12,18,6
+Elgeyo Marakwet,medical_officers,level_2,1,0.0,0.0,85.4,0,1,1,0
+Elgeyo Marakwet,nursing,level_2,3,0.1,25.0,61.5,1,3,4,1
+Elgeyo Marakwet,clinical_officers,level_2,1,0.0,0.0,94.7,0,1,1,0
+Elgeyo Marakwet,pharmacists,level_2,1,0.0,0.0,51.5,0,1,1,0
+Elgeyo Marakwet,laboratory,level_2,1,0.0,0.0,85.3,0,1,1,0
+Elgeyo Marakwet,radiology,level_2,1,0.0,0.0,61.7,0,1,1,0
+Elgeyo Marakwet,medical_officers,level_3,1,0.0,50.0,56.0,1,1,2,1
+Elgeyo Marakwet,nursing,level_3,6,0.1,33.3,59.1,3,6,9,3
+Elgeyo Marakwet,clinical_officers,level_3,2,0.0,33.3,69.4,1,2,3,1
+Elgeyo Marakwet,pharmacists,level_3,1,0.0,0.0,85.4,0,1,1,0
+Elgeyo Marakwet,laboratory,level_3,1,0.0,0.0,72.2,0,1,1,0
+Elgeyo Marakwet,radiology,level_3,1,0.0,0.0,63.9,0,1,1,0
+Elgeyo Marakwet,medical_officers,level_4,4,0.1,0.0,84.1,0,4,4,0
+Elgeyo Marakwet,nursing,level_4,16,0.4,27.3,73.7,6,16,22,6
+Elgeyo Marakwet,clinical_officers,level_4,3,0.1,40.0,63.3,2,3,5,2
+Elgeyo Marakwet,pharmacists,level_4,2,0.0,0.0,77.7,0,2,2,0
+Elgeyo Marakwet,laboratory,level_4,3,0.1,0.0,90.2,0,3,3,0
+Elgeyo Marakwet,radiology,level_4,2,0.0,0.0,80.1,0,2,2,0
+Elgeyo Marakwet,medical_officers,level_5,5,0.1,16.7,82.9,1,5,6,1
+Elgeyo Marakwet,nursing,level_5,26,0.6,39.0,58.6,16,25,41,16
+Elgeyo Marakwet,clinical_officers,level_5,8,0.2,41.7,62.8,5,7,12,5
+Elgeyo Marakwet,pharmacists,level_5,4,0.1,0.0,91.5,0,4,4,0
+Elgeyo Marakwet,laboratory,level_5,4,0.1,20.0,73.2,1,4,5,1
+Elgeyo Marakwet,radiology,level_5,3,0.1,40.0,58.5,2,3,5,2
+Elgeyo Marakwet,medical_officers,level_6,9,0.2,18.2,83.8,2,9,11,2
+Elgeyo Marakwet,nursing,level_6,65,1.4,23.2,72.3,19,63,82,19
+Elgeyo Marakwet,clinical_officers,level_6,12,0.3,36.8,57.7,7,12,19,7
+Elgeyo Marakwet,pharmacists,level_6,5,0.1,28.6,68.4,2,5,7,2
+Elgeyo Marakwet,laboratory,level_6,9,0.2,11.1,83.7,1,8,9,1
+Elgeyo Marakwet,radiology,level_6,8,0.2,11.1,82.2,1,8,9,1
+Embu,medical_officers,level_2,1,0.0,50.0,76.0,1,1,2,1
+Embu,nursing,level_2,5,0.1,37.5,60.9,3,5,8,3
+Embu,clinical_officers,level_2,1,0.0,50.0,64.2,1,1,2,1
+Embu,pharmacists,level_2,1,0.0,0.0,60.2,0,1,1,0
+Embu,laboratory,level_2,1,0.0,0.0,74.4,0,1,1,0
+Embu,radiology,level_2,1,0.0,0.0,74.4,0,1,1,0
+Embu,medical_officers,level_3,3,0.0,25.0,77.5,1,3,4,1
+Embu,nursing,level_3,16,0.3,16.7,81.5,3,15,18,3
+Embu,clinical_officers,level_3,4,0.1,20.0,74.3,1,4,5,1
+Embu,pharmacists,level_3,1,0.0,0.0,70.6,0,1,1,0
+Embu,laboratory,level_3,2,0.0,33.3,61.5,1,2,3,1
+Embu,radiology,level_3,2,0.0,0.0,95.3,0,2,2,0
+Embu,medical_officers,level_4,5,0.1,16.7,93.7,1,5,6,1
+Embu,nursing,level_4,35,0.6,20.0,76.0,8,32,40,8
+Embu,clinical_officers,level_4,9,0.1,9.1,87.6,1,10,11,1
+Embu,pharmacists,level_4,3,0.0,25.0,80.5,1,3,4,1
+Embu,laboratory,level_4,3,0.0,40.0,53.5,2,3,5,2
+Embu,radiology,level_4,3,0.0,0.0,95.3,0,3,3,0
+Embu,medical_officers,level_5,5,0.1,45.5,55.8,5,6,11,5
+Embu,nursing,level_5,40,0.7,40.9,55.2,27,39,66,27
+Embu,clinical_officers,level_5,15,0.2,22.2,76.9,4,14,18,4
+Embu,pharmacists,level_5,5,0.1,16.7,94.0,1,5,6,1
+Embu,laboratory,level_5,7,0.1,12.5,87.3,1,7,8,1
+Embu,radiology,level_5,5,0.1,25.0,72.0,2,6,8,2
+Embu,medical_officers,level_6,25,0.4,17.9,82.8,5,23,28,5
+Embu,nursing,level_6,102,1.7,37.9,61.4,58,95,153,58
+Embu,clinical_officers,level_6,22,0.4,27.3,69.3,9,24,33,9
+Embu,pharmacists,level_6,11,0.2,7.7,93.6,1,12,13,1
+Embu,laboratory,level_6,22,0.4,4.3,99.1,1,22,23,1
+Embu,radiology,level_6,11,0.2,26.7,69.6,4,11,15,4
+Garissa,medical_officers,level_2,2,0.0,33.3,53.1,1,2,3,1
+Garissa,nursing,level_2,12,0.1,27.8,69.9,5,13,18,5
+Garissa,clinical_officers,level_2,4,0.0,0.0,93.9,0,4,4,0
+Garissa,pharmacists,level_2,1,0.0,0.0,67.5,0,1,1,0
+Garissa,laboratory,level_2,1,0.0,50.0,77.3,1,1,2,1
+Garissa,radiology,level_2,2,0.0,0.0,73.5,0,2,2,0
+Garissa,medical_officers,level_3,4,0.0,20.0,85.9,1,4,5,1
+Garissa,nursing,level_3,31,0.4,11.8,88.9,4,30,34,4
+Garissa,clinical_officers,level_3,5,0.1,44.4,60.2,4,5,9,4
+Garissa,pharmacists,level_3,2,0.0,33.3,81.8,1,2,3,1
+Garissa,laboratory,level_3,3,0.0,25.0,66.6,1,3,4,1
+Garissa,radiology,level_3,3,0.0,0.0,89.1,0,3,3,0
+Garissa,medical_officers,level_4,7,0.1,30.0,68.4,3,7,10,3
+Garissa,nursing,level_4,58,0.7,26.4,75.6,19,53,72,19
+Garissa,clinical_officers,level_4,10,0.1,38.9,60.1,7,11,18,7
+Garissa,pharmacists,level_4,4,0.0,33.3,64.0,2,4,6,2
+Garissa,laboratory,level_4,8,0.1,11.1,84.0,1,8,9,1
+Garissa,radiology,level_4,5,0.1,16.7,74.5,1,5,6,1
+Garissa,medical_officers,level_5,12,0.1,36.8,65.4,7,12,19,7
+Garissa,nursing,level_5,90,1.1,22.0,74.0,24,85,109,24
+Garissa,clinical_officers,level_5,34,0.4,23.8,69.7,10,32,42,10
+Garissa,pharmacists,level_5,8,0.1,11.1,89.0,1,8,9,1
+Garissa,laboratory,level_5,15,0.2,15.8,85.5,3,16,19,3
+Garissa,radiology,level_5,11,0.1,26.7,75.8,4,11,15,4
+Garissa,medical_officers,level_6,21,0.2,39.5,56.9,15,23,38,15
+Garissa,nursing,level_6,251,3.0,4.0,96.5,10,237,247,10
+Garissa,clinical_officers,level_6,42,0.5,28.8,70.7,17,42,59,17
+Garissa,pharmacists,level_6,19,0.2,25.0,75.3,6,18,24,6
+Garissa,laboratory,level_6,35,0.4,7.9,85.9,3,35,38,3
+Garissa,radiology,level_6,16,0.2,37.5,60.4,9,15,24,9
+Homa Bay,medical_officers,level_2,3,0.0,25.0,69.4,1,3,4,1
+Homa Bay,nursing,level_2,16,0.1,19.0,77.9,4,17,21,4
+Homa Bay,clinical_officers,level_2,6,0.1,14.3,79.7,1,6,7,1
+Homa Bay,pharmacists,level_2,1,0.0,50.0,54.5,1,1,2,1
+Homa Bay,laboratory,level_2,2,0.0,33.3,75.5,1,2,3,1
+Homa Bay,radiology,level_2,2,0.0,0.0,81.4,0,2,2,0
+Homa Bay,medical_officers,level_3,6,0.1,25.0,67.7,2,6,8,2
+Homa Bay,nursing,level_3,27,0.2,39.0,56.5,16,25,41,16
+Homa Bay,clinical_officers,level_3,9,0.1,9.1,93.5,1,10,11,1
+Homa Bay,pharmacists,level_3,2,0.0,33.3,57.4,1,2,3,1
+Homa Bay,laboratory,level_3,4,0.0,33.3,61.8,2,4,6,2
+Homa Bay,radiology,level_3,4,0.0,20.0,71.2,1,4,5,1
+Homa Bay,medical_officers,level_4,15,0.1,11.8,86.0,2,15,17,2
+Homa Bay,nursing,level_4,71,0.6,2.8,90.9,2,70,72,2
+Homa Bay,clinical_officers,level_4,17,0.2,25.0,76.1,6,18,24,6
+Homa Bay,pharmacists,level_4,5,0.0,37.5,58.6,3,5,8,3
+Homa Bay,laboratory,level_4,6,0.1,45.5,59.1,5,6,11,5
+Homa Bay,radiology,level_4,5,0.0,37.5,61.8,3,5,8,3
+Homa Bay,medical_officers,level_5,24,0.2,7.7,83.5,2,24,26,2
+Homa Bay,nursing,level_5,111,1.0,23.6,76.9,34,110,144,34
+Homa Bay,clinical_officers,level_5,41,0.4,4.4,94.9,2,43,45,2
+Homa Bay,pharmacists,level_5,9,0.1,35.7,59.4,5,9,14,5
+Homa Bay,laboratory,level_5,19,0.2,19.0,84.7,4,17,21,4
+Homa Bay,radiology,level_5,15,0.1,11.1,86.9,2,16,18,2
+Homa Bay,medical_officers,level_6,48,0.4,19.6,76.2,11,45,56,11
+Homa Bay,nursing,level_6,261,2.3,7.5,90.4,23,285,308,23
+Homa Bay,clinical_officers,level_6,87,0.8,13.7,82.2,14,88,102,14
+Homa Bay,pharmacists,level_6,25,0.2,22.6,75.8,7,24,31,7
+Homa Bay,laboratory,level_6,48,0.4,11.1,83.1,6,48,54,6
+Homa Bay,radiology,level_6,24,0.2,26.5,69.8,9,25,34,9
+Isiolo,medical_officers,level_2,1,0.0,0.0,83.4,0,1,1,0
+Isiolo,nursing,level_2,3,0.1,25.0,66.1,1,3,4,1
+Isiolo,clinical_officers,level_2,1,0.0,0.0,75.0,0,1,1,0
+Isiolo,pharmacists,level_2,1,0.0,0.0,83.3,0,1,1,0
+Isiolo,laboratory,level_2,1,0.0,0.0,78.4,0,1,1,0
+Isiolo,radiology,level_2,1,0.0,0.0,87.7,0,1,1,0
+Isiolo,medical_officers,level_3,1,0.0,0.0,81.7,0,1,1,0
+Isiolo,nursing,level_3,9,0.3,0.0,94.1,0,9,9,0
+Isiolo,clinical_officers,level_3,1,0.0,50.0,70.0,1,1,2,1
+Isiolo,pharmacists,level_3,1,0.0,0.0,71.8,0,1,1,0
+Isiolo,laboratory,level_3,1,0.0,0.0,85.6,0,1,1,0
+Isiolo,radiology,level_3,1,0.0,0.0,82.1,0,1,1,0
+Isiolo,medical_officers,level_4,2,0.1,33.3,71.4,1,2,3,1
+Isiolo,nursing,level_4,14,0.5,13.3,78.5,2,13,15,2
+Isiolo,clinical_officers,level_4,2,0.1,33.3,80.5,1,2,3,1
+Isiolo,pharmacists,level_4,1,0.0,0.0,91.0,0,1,1,0
+Isiolo,laboratory,level_4,1,0.0,50.0,62.6,1,1,2,1
+Isiolo,radiology,level_4,1,0.0,0.0,55.0,0,1,1,0
+Isiolo,medical_officers,level_5,6,0.2,0.0,93.4,0,6,6,0
+Isiolo,nursing,level_5,22,0.8,35.5,61.6,11,20,31,11
+Isiolo,clinical_officers,level_5,6,0.2,25.0,82.7,2,6,8,2
+Isiolo,pharmacists,level_5,1,0.0,50.0,63.0,1,1,2,1
+Isiolo,laboratory,level_5,3,0.1,25.0,65.8,1,3,4,1
+Isiolo,radiology,level_5,3,0.1,0.0,86.0,0,3,3,0
+Isiolo,medical_officers,level_6,7,0.3,41.7,63.9,5,7,12,5
+Isiolo,nursing,level_6,60,2.2,11.6,85.7,8,61,69,8
+Isiolo,clinical_officers,level_6,11,0.4,37.5,61.5,6,10,16,6
+Isiolo,pharmacists,level_6,6,0.2,0.0,85.9,0,6,6,0
+Isiolo,laboratory,level_6,7,0.3,22.2,77.3,2,7,9,2
+Isiolo,radiology,level_6,6,0.2,0.0,85.8,0,6,6,0
+Kajiado,medical_officers,level_2,2,0.0,33.3,74.2,1,2,3,1
+Kajiado,nursing,level_2,19,0.2,5.6,89.9,1,17,18,1
+Kajiado,clinical_officers,level_2,5,0.0,14.3,82.8,1,6,7,1
+Kajiado,pharmacists,level_2,2,0.0,0.0,72.7,0,2,2,0
+Kajiado,laboratory,level_2,3,0.0,25.0,77.6,1,3,4,1
+Kajiado,radiology,level_2,2,0.0,0.0,90.5,0,2,2,0
+Kajiado,medical_officers,level_3,6,0.1,14.3,89.8,1,6,7,1
+Kajiado,nursing,level_3,34,0.3,16.3,86.1,7,36,43,7
+Kajiado,clinical_officers,level_3,11,0.1,7.7,89.9,1,12,13,1
+Kajiado,pharmacists,level_3,2,0.0,33.3,76.4,1,2,3,1
+Kajiado,laboratory,level_3,5,0.0,16.7,79.3,1,5,6,1
+Kajiado,radiology,level_3,4,0.0,0.0,87.2,0,4,4,0
+Kajiado,medical_officers,level_4,11,0.1,29.4,72.7,5,12,17,5
+Kajiado,nursing,level_4,44,0.4,41.1,59.0,30,43,73,30
+Kajiado,clinical_officers,level_4,20,0.2,13.6,91.0,3,19,22,3
+Kajiado,pharmacists,level_4,4,0.0,33.3,62.2,2,4,6,2
+Kajiado,laboratory,level_4,7,0.1,36.4,59.8,4,7,11,4
+Kajiado,radiology,level_4,7,0.1,36.4,64.4,4,7,11,4
+Kajiado,medical_officers,level_5,23,0.2,26.5,69.1,9,25,34,9
+Kajiado,nursing,level_5,147,1.3,1.8,90.9,3,163,166,3
+Kajiado,clinical_officers,level_5,36,0.3,19.0,76.0,8,34,42,8
+Kajiado,pharmacists,level_5,12,0.1,31.2,67.1,5,11,16,5
+Kajiado,laboratory,level_5,15,0.1,39.1,62.6,9,14,23,9
+Kajiado,radiology,level_5,13,0.1,18.8,82.1,3,13,16,3
+Kajiado,medical_officers,level_6,41,0.4,11.8,81.1,6,45,51,6
+Kajiado,nursing,level_6,364,3.2,9.5,83.9,38,360,398,38
+Kajiado,clinical_officers,level_6,93,0.8,2.1,100.0,2,92,94,2
+Kajiado,pharmacists,level_6,27,0.2,20.0,82.0,7,28,35,7
+Kajiado,laboratory,level_6,41,0.4,9.3,88.1,4,39,43,4
+Kajiado,radiology,level_6,27,0.2,34.9,62.5,15,28,43,15
+Kakamega,medical_officers,level_2,2,0.0,33.3,82.2,1,2,3,1
+Kakamega,nursing,level_2,11,0.1,21.4,83.5,3,11,14,3
+Kakamega,clinical_officers,level_2,4,0.0,20.0,75.5,1,4,5,1
+Kakamega,pharmacists,level_2,2,0.0,0.0,71.6,0,2,2,0
+Kakamega,laboratory,level_2,2,0.0,33.3,81.4,1,2,3,1
+Kakamega,radiology,level_2,2,0.0,0.0,85.0,0,2,2,0
+Kakamega,medical_officers,level_3,3,0.0,40.0,62.9,2,3,5,2
+Kakamega,nursing,level_3,19,0.1,35.5,58.5,11,20,31,11
+Kakamega,clinical_officers,level_3,7,0.0,30.0,65.1,3,7,10,3
+Kakamega,pharmacists,level_3,2,0.0,33.3,77.7,1,2,3,1
+Kakamega,laboratory,level_3,3,0.0,40.0,62.6,2,3,5,2
+Kakamega,radiology,level_3,2,0.0,50.0,61.9,2,2,4,2
+Kakamega,medical_officers,level_4,8,0.0,27.3,72.3,3,8,11,3
+Kakamega,nursing,level_4,47,0.2,33.3,62.7,23,46,69,23
+Kakamega,clinical_officers,level_4,14,0.1,17.6,81.2,3,14,17,3
+Kakamega,pharmacists,level_4,5,0.0,16.7,78.3,1,5,6,1
+Kakamega,laboratory,level_4,6,0.0,25.0,68.2,2,6,8,2
+Kakamega,radiology,level_4,6,0.0,14.3,88.4,1,6,7,1
+Kakamega,medical_officers,level_5,14,0.1,37.5,62.4,9,15,24,9
+Kakamega,nursing,level_5,66,0.3,35.4,59.5,40,73,113,40
+Kakamega,clinical_officers,level_5,32,0.2,31.1,67.1,14,31,45,14
+Kakamega,pharmacists,level_5,9,0.0,0.0,95.4,0,10,10,0
+Kakamega,laboratory,level_5,17,0.1,5.6,97.5,1,17,18,1
+Kakamega,radiology,level_5,15,0.1,0.0,97.1,0,14,14,0
+Kakamega,medical_officers,level_6,27,0.1,36.4,64.8,16,28,44,16
+Kakamega,nursing,level_6,268,1.4,8.5,90.9,26,280,306,26
+Kakamega,clinical_officers,level_6,65,0.3,23.2,78.3,19,63,82,19
+Kakamega,pharmacists,level_6,14,0.1,25.0,74.6,5,15,20,5
+Kakamega,laboratory,level_6,28,0.1,11.8,84.2,4,30,34,4
+Kakamega,radiology,level_6,17,0.1,28.0,71.3,7,18,25,7
+Kericho,medical_officers,level_2,3,0.0,25.0,90.1,1,3,4,1
+Kericho,nursing,level_2,16,0.1,11.1,92.9,2,16,18,2
+Kericho,clinical_officers,level_2,6,0.1,0.0,91.4,0,6,6,0
+Kericho,pharmacists,level_2,1,0.0,50.0,60.2,1,1,2,1
+Kericho,laboratory,level_2,2,0.0,33.3,58.2,1,2,3,1
+Kericho,radiology,level_2,2,0.0,0.0,82.0,0,2,2,0
+Kericho,medical_officers,level_3,6,0.1,14.3,82.4,1,6,7,1
+Kericho,nursing,level_3,27,0.2,37.2,59.3,16,27,43,16
+Kericho,clinical_officers,level_3,8,0.1,33.3,68.5,4,8,12,4
+Kericho,pharmacists,level_3,3,0.0,25.0,78.4,1,3,4,1
+Kericho,laboratory,level_3,3,0.0,40.0,53.2,2,3,5,2
+Kericho,radiology,level_3,4,0.0,0.0,82.8,0,4,4,0
+Kericho,medical_officers,level_4,8,0.1,38.5,62.7,5,8,13,5
+Kericho,nursing,level_4,86,0.8,3.1,97.4,3,94,97,3
+Kericho,clinical_officers,level_4,28,0.3,3.7,94.2,1,26,27,1
+Kericho,pharmacists,level_4,9,0.1,0.0,96.6,0,9,9,0
+Kericho,laboratory,level_4,9,0.1,42.9,60.6,6,8,14,6
+Kericho,radiology,level_4,10,0.1,0.0,90.6,0,10,10,0
+Kericho,medical_officers,level_5,21,0.2,41.2,61.6,14,20,34,14
+Kericho,nursing,level_5,86,0.8,38.8,63.1,59,93,152,59
+Kericho,clinical_officers,level_5,32,0.3,34.7,65.2,17,32,49,17
+Kericho,pharmacists,level_5,13,0.1,7.7,94.9,1,12,13,1
+Kericho,laboratory,level_5,16,0.1,40.0,58.8,10,15,25,10
+Kericho,radiology,level_5,16,0.1,21.1,76.3,4,15,19,4
+Kericho,medical_officers,level_6,47,0.4,15.5,87.9,9,49,58,9
+Kericho,nursing,level_6,254,2.3,26.3,69.5,96,269,365,96
+Kericho,clinical_officers,level_6,58,0.5,30.5,67.9,25,57,82,25
+Kericho,pharmacists,level_6,27,0.2,14.3,82.5,5,30,35,5
+Kericho,laboratory,level_6,47,0.4,17.3,77.1,9,43,52,9
+Kericho,radiology,level_6,27,0.2,23.5,78.4,8,26,34,8
+Kiambu,medical_officers,level_2,6,0.0,33.3,70.9,3,6,9,3
+Kiambu,nursing,level_2,44,0.2,6.7,87.3,3,42,45,3
+Kiambu,clinical_officers,level_2,9,0.0,38.5,55.3,5,8,13,5
+Kiambu,pharmacists,level_2,2,0.0,50.0,59.1,2,2,4,2
+Kiambu,laboratory,level_2,4,0.0,33.3,76.3,2,4,6,2
+Kiambu,radiology,level_2,2,0.0,50.0,58.7,2,2,4,2
+Kiambu,medical_officers,level_3,16,0.1,16.7,78.0,3,15,18,3
+Kiambu,nursing,level_3,68,0.3,22.8,80.5,21,71,92,21
+Kiambu,clinical_officers,level_3,22,0.1,12.5,89.4,3,21,24,3
+Kiambu,pharmacists,level_3,6,0.0,33.3,70.6,3,6,9,3
+Kiambu,laboratory,level_3,8,0.0,33.3,71.6,4,8,12,4
+Kiambu,radiology,level_3,9,0.0,0.0,97.5,0,9,9,0
+Kiambu,medical_officers,level_4,23,0.1,20.0,77.3,6,24,30,6
+Kiambu,nursing,level_4,157,0.6,15.1,79.0,26,146,172,26
+Kiambu,clinical_officers,level_4,35,0.1,15.9,84.9,7,37,44,7
+Kiambu,pharmacists,level_4,7,0.0,46.2,54.0,6,7,13,6
+Kiambu,laboratory,level_4,27,0.1,7.4,90.9,2,25,27,2
+Kiambu,radiology,level_4,11,0.0,25.0,73.9,4,12,16,4
+Kiambu,medical_officers,level_5,41,0.2,24.5,74.8,13,40,53,13
+Kiambu,nursing,level_5,239,1.0,12.8,85.9,37,252,289,37
+Kiambu,clinical_officers,level_5,76,0.3,37.3,58.6,44,74,118,44
+Kiambu,pharmacists,level_5,19,0.1,27.6,69.1,8,21,29,8
+Kiambu,laboratory,level_5,50,0.2,5.8,89.6,3,49,52,3
+Kiambu,radiology,level_5,29,0.1,18.2,84.4,6,27,33,6
+Kiambu,medical_officers,level_6,100,0.4,22.3,77.4,29,101,130,29
+Kiambu,nursing,level_6,579,2.3,1.9,95.4,12,609,621,12
+Kiambu,clinical_officers,level_6,185,0.7,5.7,98.3,11,183,194,11
+Kiambu,pharmacists,level_6,44,0.2,28.8,68.1,17,42,59,17
+Kiambu,laboratory,level_6,70,0.3,37.1,57.6,39,66,105,39
+Kiambu,radiology,level_6,65,0.3,24.4,78.3,21,65,86,21
+Kilifi,medical_officers,level_2,4,0.0,0.0,89.7,0,4,4,0
+Kilifi,nursing,level_2,16,0.1,11.1,93.6,2,16,18,2
+Kilifi,clinical_officers,level_2,5,0.0,16.7,73.9,1,5,6,1
+Kilifi,pharmacists,level_2,1,0.0,50.0,64.7,1,1,2,1
+Kilifi,laboratory,level_2,3,0.0,0.0,94.1,0,3,3,0
+Kilifi,radiology,level_2,1,0.0,50.0,72.7,1,1,2,1
+Kilifi,medical_officers,level_3,6,0.0,25.0,74.6,2,6,8,2
+Kilifi,nursing,level_3,25,0.2,34.9,66.5,15,28,43,15
+Kilifi,clinical_officers,level_3,10,0.1,8.3,82.2,1,11,12,1
+Kilifi,pharmacists,level_3,3,0.0,25.0,72.1,1,3,4,1
+Kilifi,laboratory,level_3,5,0.0,16.7,95.2,1,5,6,1
+Kilifi,radiology,level_3,3,0.0,25.0,69.5,1,3,4,1
+Kilifi,medical_officers,level_4,9,0.1,35.7,66.1,5,9,14,5
+Kilifi,nursing,level_4,68,0.5,5.1,96.9,4,74,78,4
+Kilifi,clinical_officers,level_4,23,0.2,20.7,82.9,6,23,29,6
+Kilifi,pharmacists,level_4,5,0.0,44.4,56.9,4,5,9,4
+Kilifi,laboratory,level_4,9,0.1,30.8,70.3,4,9,13,4
+Kilifi,radiology,level_4,8,0.1,36.4,62.6,4,7,11,4
+Kilifi,medical_officers,level_5,23,0.2,34.4,62.1,11,21,32,11
+Kilifi,nursing,level_5,144,1.0,22.8,71.0,46,156,202,46
+Kilifi,clinical_officers,level_5,39,0.3,22.9,74.3,11,37,48,11
+Kilifi,pharmacists,level_5,15,0.1,6.7,91.3,1,14,15,1
+Kilifi,laboratory,level_5,24,0.2,20.7,82.9,6,23,29,6
+Kilifi,radiology,level_5,19,0.1,5.0,89.5,1,19,20,1
+Kilifi,medical_officers,level_6,49,0.3,25.0,70.5,17,51,68,17
+Kilifi,nursing,level_6,193,1.3,30.8,64.1,92,207,299,92
+Kilifi,clinical_officers,level_6,96,0.7,4.3,96.8,4,88,92,4
+Kilifi,pharmacists,level_6,19,0.1,34.5,62.9,10,19,29,10
+Kilifi,laboratory,level_6,44,0.3,27.1,71.8,16,43,59,16
+Kilifi,radiology,level_6,26,0.2,28.2,70.0,11,28,39,11
+Kirinyaga,medical_officers,level_2,1,0.0,50.0,72.6,1,1,2,1
+Kirinyaga,nursing,level_2,6,0.1,33.3,62.0,3,6,9,3
+Kirinyaga,clinical_officers,level_2,2,0.0,33.3,70.9,1,2,3,1
+Kirinyaga,pharmacists,level_2,1,0.0,0.0,90.2,0,1,1,0
+Kirinyaga,laboratory,level_2,1,0.0,0.0,58.2,0,1,1,0
+Kirinyaga,radiology,level_2,1,0.0,0.0,88.7,0,1,1,0
+Kirinyaga,medical_officers,level_3,3,0.0,25.0,69.8,1,3,4,1
+Kirinyaga,nursing,level_3,15,0.2,26.3,77.9,5,14,19,5
+Kirinyaga,clinical_officers,level_3,4,0.1,33.3,72.3,2,4,6,2
+Kirinyaga,pharmacists,level_3,2,0.0,0.0,70.1,0,2,2,0
+Kirinyaga,laboratory,level_3,1,0.0,50.0,74.4,1,1,2,1
+Kirinyaga,radiology,level_3,1,0.0,50.0,67.3,1,1,2,1
+Kirinyaga,medical_officers,level_4,4,0.1,33.3,58.4,2,4,6,2
+Kirinyaga,nursing,level_4,27,0.4,33.3,63.9,13,26,39,13
+Kirinyaga,clinical_officers,level_4,6,0.1,33.3,71.8,3,6,9,3
+Kirinyaga,pharmacists,level_4,3,0.0,25.0,62.6,1,3,4,1
+Kirinyaga,laboratory,level_4,6,0.1,0.0,89.4,0,6,6,0
+Kirinyaga,radiology,level_4,3,0.0,25.0,70.1,1,3,4,1
+Kirinyaga,medical_officers,level_5,9,0.1,18.2,74.3,2,9,11,2
+Kirinyaga,nursing,level_5,52,0.9,26.0,70.9,19,54,73,19
+Kirinyaga,clinical_officers,level_5,19,0.3,4.5,90.9,1,21,22,1
+Kirinyaga,pharmacists,level_5,4,0.1,42.9,57.8,3,4,7,3
+Kirinyaga,laboratory,level_5,6,0.1,25.0,71.9,2,6,8,2
+Kirinyaga,radiology,level_5,5,0.1,37.5,64.9,3,5,8,3
+Kirinyaga,medical_officers,level_6,18,0.3,18.2,82.3,4,18,22,4
+Kirinyaga,nursing,level_6,142,2.3,18.1,79.3,29,131,160,29
+Kirinyaga,clinical_officers,level_6,42,0.7,4.5,97.3,2,42,44,2
+Kirinyaga,pharmacists,level_6,8,0.1,33.3,68.5,4,8,12,4
+Kirinyaga,laboratory,level_6,18,0.3,9.5,86.4,2,19,21,2
+Kirinyaga,radiology,level_6,16,0.3,11.1,94.2,2,16,18,2
+Kisii,medical_officers,level_2,2,0.0,33.3,66.2,1,2,3,1
+Kisii,nursing,level_2,12,0.1,7.7,88.0,1,12,13,1
+Kisii,clinical_officers,level_2,2,0.0,33.3,76.9,1,2,3,1
+Kisii,pharmacists,level_2,1,0.0,0.0,60.6,0,1,1,0
+Kisii,laboratory,level_2,1,0.0,50.0,63.0,1,1,2,1
+Kisii,radiology,level_2,2,0.0,0.0,86.8,0,2,2,0
+Kisii,medical_officers,level_3,4,0.0,33.3,66.0,2,4,6,2
+Kisii,nursing,level_3,20,0.2,30.0,72.6,9,21,30,9
+Kisii,clinical_officers,level_3,8,0.1,22.2,75.6,2,7,9,2
+Kisii,pharmacists,level_3,2,0.0,33.3,71.3,1,2,3,1
+Kisii,laboratory,level_3,4,0.0,20.0,75.0,1,4,5,1
+Kisii,radiology,level_3,3,0.0,0.0,88.1,0,3,3,0
+Kisii,medical_officers,level_4,8,0.1,30.0,70.0,3,7,10,3
+Kisii,nursing,level_4,43,0.3,16.7,84.8,9,45,54,9
+Kisii,clinical_officers,level_4,19,0.1,5.3,97.1,1,18,19,1
+Kisii,pharmacists,level_4,4,0.0,20.0,78.1,1,4,5,1
+Kisii,laboratory,level_4,6,0.0,25.0,71.6,2,6,8,2
+Kisii,radiology,level_4,5,0.0,16.7,87.2,1,5,6,1
+Kisii,medical_officers,level_5,21,0.2,8.7,88.8,2,21,23,2
+Kisii,nursing,level_5,61,0.5,39.4,58.6,37,57,94,37
+Kisii,clinical_officers,level_5,29,0.2,13.5,82.6,5,32,37,5
+Kisii,pharmacists,level_5,7,0.1,30.0,69.9,3,7,10,3
+Kisii,laboratory,level_5,15,0.1,22.2,74.8,4,14,18,4
+Kisii,radiology,level_5,13,0.1,7.1,89.3,1,13,14,1
+Kisii,medical_officers,level_6,36,0.3,4.8,93.2,2,40,42,2
+Kisii,nursing,level_6,190,1.5,25.7,70.7,65,188,253,65
+Kisii,clinical_officers,level_6,42,0.3,24.1,69.6,13,41,54,13
+Kisii,pharmacists,level_6,16,0.1,15.8,77.2,3,16,19,3
+Kisii,laboratory,level_6,25,0.2,28.1,69.3,9,23,32,9
+Kisii,radiology,level_6,16,0.1,23.8,75.2,5,16,21,5
+Kisumu,medical_officers,level_2,2,0.0,0.0,84.4,0,2,2,0
+Kisumu,nursing,level_2,9,0.1,33.3,62.2,4,8,12,4
+Kisumu,clinical_officers,level_2,2,0.0,33.3,71.3,1,2,3,1
+Kisumu,pharmacists,level_2,1,0.0,0.0,71.5,0,1,1,0
+Kisumu,laboratory,level_2,2,0.0,0.0,86.9,0,2,2,0
+Kisumu,radiology,level_2,1,0.0,0.0,92.1,0,1,1,0
+Kisumu,medical_officers,level_3,3,0.0,40.0,63.3,2,3,5,2
+Kisumu,nursing,level_3,19,0.2,14.3,82.8,3,18,21,3
+Kisumu,clinical_officers,level_3,5,0.0,28.6,78.0,2,5,7,2
+Kisumu,pharmacists,level_3,1,0.0,50.0,58.1,1,1,2,1
+Kisumu,laboratory,level_3,4,0.0,0.0,84.1,0,4,4,0
+Kisumu,radiology,level_3,1,0.0,50.0,63.0,1,1,2,1
+Kisumu,medical_officers,level_4,7,0.1,22.2,74.3,2,7,9,2
+Kisumu,nursing,level_4,37,0.3,5.3,91.9,2,36,38,2
+Kisumu,clinical_officers,level_4,12,0.1,0.0,98.2,0,12,12,0
+Kisumu,pharmacists,level_4,3,0.0,25.0,82.1,1,3,4,1
+Kisumu,laboratory,level_4,6,0.1,14.3,79.7,1,6,7,1
+Kisumu,radiology,level_4,4,0.0,0.0,90.8,0,4,4,0
+Kisumu,medical_officers,level_5,13,0.1,29.4,63.6,5,12,17,5
+Kisumu,nursing,level_5,77,0.7,2.5,89.4,2,78,80,2
+Kisumu,clinical_officers,level_5,23,0.2,21.4,78.5,6,22,28,6
+Kisumu,pharmacists,level_5,7,0.1,11.1,86.6,1,8,9,1
+Kisumu,laboratory,level_5,8,0.1,42.9,56.7,6,8,14,6
+Kisumu,radiology,level_5,9,0.1,20.0,80.7,2,8,10,2
+Kisumu,medical_officers,level_6,21,0.2,31.0,72.2,9,20,29,9
+Kisumu,nursing,level_6,169,1.5,10.3,87.4,19,166,185,19
+Kisumu,clinical_officers,level_6,40,0.3,23.1,78.0,12,40,52,12
+Kisumu,pharmacists,level_6,10,0.1,15.4,84.0,2,11,13,2
+Kisumu,laboratory,level_6,20,0.2,22.2,76.6,6,21,27,6
+Kisumu,radiology,level_6,15,0.1,31.8,67.9,7,15,22,7
+Kwale,medical_officers,level_2,1,0.0,50.0,68.3,1,1,2,1
+Kwale,nursing,level_2,5,0.1,14.3,78.6,1,6,7,1
+Kwale,clinical_officers,level_2,2,0.0,0.0,96.0,0,2,2,0
+Kwale,pharmacists,level_2,1,0.0,0.0,70.7,0,1,1,0
+Kwale,laboratory,level_2,1,0.0,0.0,62.3,0,1,1,0
+Kwale,radiology,level_2,1,0.0,0.0,82.0,0,1,1,0
+Kwale,medical_officers,level_3,2,0.0,33.3,59.9,1,2,3,1
+Kwale,nursing,level_3,15,0.2,16.7,79.0,3,15,18,3
+Kwale,clinical_officers,level_3,3,0.0,25.0,64.2,1,3,4,1
+Kwale,pharmacists,level_3,2,0.0,0.0,83.8,0,2,2,0
+Kwale,laboratory,level_3,2,0.0,0.0,81.0,0,2,2,0
+Kwale,radiology,level_3,1,0.0,0.0,70.5,0,1,1,0
+Kwale,medical_officers,level_4,5,0.1,16.7,83.2,1,5,6,1
+Kwale,nursing,level_4,27,0.3,27.0,75.6,10,27,37,10
+Kwale,clinical_officers,level_4,6,0.1,12.5,88.3,1,7,8,1
+Kwale,pharmacists,level_4,3,0.0,0.0,79.5,0,3,3,0
+Kwale,laboratory,level_4,3,0.0,25.0,89.1,1,3,4,1
+Kwale,radiology,level_4,3,0.0,0.0,91.8,0,3,3,0
+Kwale,medical_officers,level_5,7,0.1,36.4,58.4,4,7,11,4
+Kwale,nursing,level_5,34,0.4,27.5,73.6,14,37,51,14
+Kwale,clinical_officers,level_5,13,0.2,30.0,73.1,6,14,20,6
+Kwale,pharmacists,level_5,4,0.0,33.3,70.3,2,4,6,2
+Kwale,laboratory,level_5,10,0.1,0.0,91.4,0,9,9,0
+Kwale,radiology,level_5,7,0.1,0.0,95.7,0,6,6,0
+Kwale,medical_officers,level_6,22,0.3,23.1,76.4,6,20,26,6
+Kwale,nursing,level_6,74,0.9,35.4,62.4,40,73,113,40
+Kwale,clinical_officers,level_6,29,0.3,6.9,90.7,2,27,29,2
+Kwale,pharmacists,level_6,11,0.1,0.0,99.3,0,11,11,0
+Kwale,laboratory,level_6,16,0.2,11.8,82.9,2,15,17,2
+Kwale,radiology,level_6,8,0.1,33.3,65.7,4,8,12,4
+Laikipia,medical_officers,level_2,1,0.0,0.0,74.4,0,1,1,0
+Laikipia,nursing,level_2,5,0.1,28.6,77.0,2,5,7,2
+Laikipia,clinical_officers,level_2,1,0.0,50.0,75.0,1,1,2,1
+Laikipia,pharmacists,level_2,1,0.0,0.0,72.7,0,1,1,0
+Laikipia,laboratory,level_2,1,0.0,0.0,61.4,0,1,1,0
+Laikipia,radiology,level_2,1,0.0,0.0,65.7,0,1,1,0
+Laikipia,medical_officers,level_3,1,0.0,50.0,69.2,1,1,2,1
+Laikipia,nursing,level_3,9,0.2,33.3,70.9,5,10,15,5
+Laikipia,clinical_officers,level_3,4,0.1,0.0,98.0,0,4,4,0
+Laikipia,pharmacists,level_3,1,0.0,50.0,56.8,1,1,2,1
+Laikipia,laboratory,level_3,1,0.0,50.0,67.0,1,1,2,1
+Laikipia,radiology,level_3,1,0.0,50.0,67.4,1,1,2,1
+Laikipia,medical_officers,level_4,4,0.1,20.0,84.7,1,4,5,1
+Laikipia,nursing,level_4,23,0.4,35.3,60.7,12,22,34,12
+Laikipia,clinical_officers,level_4,5,0.1,44.4,56.5,4,5,9,4
+Laikipia,pharmacists,level_4,2,0.0,33.3,76.0,1,2,3,1
+Laikipia,laboratory,level_4,2,0.0,50.0,62.6,2,2,4,2
+Laikipia,radiology,level_4,3,0.1,0.0,96.0,0,3,3,0
+Laikipia,medical_officers,level_5,7,0.1,36.4,64.2,4,7,11,4
+Laikipia,nursing,level_5,43,0.8,24.6,75.0,14,43,57,14
+Laikipia,clinical_officers,level_5,18,0.3,10.5,90.2,2,17,19,2
+Laikipia,pharmacists,level_5,4,0.1,20.0,77.8,1,4,5,1
+Laikipia,laboratory,level_5,8,0.2,10.0,94.1,1,9,10,1
+Laikipia,radiology,level_5,9,0.2,0.0,90.0,0,8,8,0
+Laikipia,medical_officers,level_6,20,0.4,26.9,71.1,7,19,26,7
+Laikipia,nursing,level_6,71,1.4,32.2,70.6,37,78,115,37
+Laikipia,clinical_officers,level_6,22,0.4,22.6,78.2,7,24,31,7
+Laikipia,pharmacists,level_6,13,0.3,7.7,97.2,1,12,13,1
+Laikipia,laboratory,level_6,9,0.2,41.2,56.4,7,10,17,7
+Laikipia,radiology,level_6,12,0.2,15.4,81.7,2,11,13,2
+Lamu,medical_officers,level_2,1,0.1,0.0,84.3,0,1,1,0
+Lamu,nursing,level_2,1,0.1,0.0,58.3,0,1,1,0
+Lamu,clinical_officers,level_2,1,0.1,0.0,74.4,0,1,1,0
+Lamu,pharmacists,level_2,1,0.1,0.0,69.8,0,1,1,0
+Lamu,laboratory,level_2,1,0.1,0.0,63.5,0,1,1,0
+Lamu,radiology,level_2,1,0.1,0.0,60.5,0,1,1,0
+Lamu,medical_officers,level_3,1,0.1,0.0,81.0,0,1,1,0
+Lamu,nursing,level_3,2,0.2,0.0,79.2,0,2,2,0
+Lamu,clinical_officers,level_3,1,0.1,0.0,57.9,0,1,1,0
+Lamu,pharmacists,level_3,1,0.1,0.0,93.0,0,1,1,0
+Lamu,laboratory,level_3,1,0.1,0.0,70.1,0,1,1,0
+Lamu,radiology,level_3,1,0.1,0.0,72.4,0,1,1,0
+Lamu,medical_officers,level_4,1,0.1,0.0,89.7,0,1,1,0
+Lamu,nursing,level_4,4,0.3,20.0,83.6,1,4,5,1
+Lamu,clinical_officers,level_4,1,0.1,0.0,63.2,0,1,1,0
+Lamu,pharmacists,level_4,1,0.1,0.0,80.2,0,1,1,0
+Lamu,laboratory,level_4,1,0.1,0.0,87.5,0,1,1,0
+Lamu,radiology,level_4,1,0.1,0.0,60.3,0,1,1,0
+Lamu,medical_officers,level_5,1,0.1,50.0,59.0,1,1,2,1
+Lamu,nursing,level_5,8,0.6,11.1,93.6,1,8,9,1
+Lamu,clinical_officers,level_5,2,0.2,33.3,64.6,1,2,3,1
+Lamu,pharmacists,level_5,1,0.1,0.0,79.8,0,1,1,0
+Lamu,laboratory,level_5,1,0.1,50.0,64.4,1,1,2,1
+Lamu,radiology,level_5,1,0.1,0.0,77.5,0,1,1,0
+Lamu,medical_officers,level_6,2,0.2,33.3,70.6,1,2,3,1
+Lamu,nursing,level_6,19,1.4,13.6,83.8,3,19,22,3
+Lamu,clinical_officers,level_6,5,0.4,16.7,85.9,1,5,6,1
+Lamu,pharmacists,level_6,1,0.1,50.0,58.9,1,1,2,1
+Lamu,laboratory,level_6,3,0.2,0.0,89.8,0,3,3,0
+Lamu,radiology,level_6,2,0.2,0.0,78.4,0,2,2,0
+Machakos,medical_officers,level_2,2,0.0,33.3,78.8,1,2,3,1
+Machakos,nursing,level_2,12,0.1,15.4,84.7,2,11,13,2
+Machakos,clinical_officers,level_2,3,0.0,25.0,70.7,1,3,4,1
+Machakos,pharmacists,level_2,1,0.0,0.0,82.7,0,1,1,0
+Machakos,laboratory,level_2,2,0.0,0.0,86.2,0,2,2,0
+Machakos,radiology,level_2,1,0.0,50.0,65.5,1,1,2,1
+Machakos,medical_officers,level_3,4,0.0,33.3,66.1,2,4,6,2
+Machakos,nursing,level_3,22,0.1,23.1,74.0,6,20,26,6
+Machakos,clinical_officers,level_3,6,0.0,25.0,68.7,2,6,8,2
+Machakos,pharmacists,level_3,2,0.0,33.3,70.9,1,2,3,1
+Machakos,laboratory,level_3,3,0.0,25.0,77.1,1,3,4,1
+Machakos,radiology,level_3,2,0.0,33.3,73.1,1,2,3,1
+Machakos,medical_officers,level_4,7,0.0,41.7,58.7,5,7,12,5
+Machakos,nursing,level_4,66,0.4,7.4,90.4,5,63,68,5
+Machakos,clinical_officers,level_4,16,0.1,10.5,93.4,2,17,19,2
+Machakos,pharmacists,level_4,3,0.0,40.0,68.1,2,3,5,2
+Machakos,laboratory,level_4,7,0.0,22.2,77.5,2,7,9,2
+Machakos,radiology,level_4,5,0.0,28.6,72.0,2,5,7,2
+Machakos,medical_officers,level_5,16,0.1,15.0,84.3,3,17,20,3
+Machakos,nursing,level_5,113,0.8,20.8,77.2,30,114,144,30
+Machakos,clinical_officers,level_5,29,0.2,27.0,68.3,10,27,37,10
+Machakos,pharmacists,level_5,6,0.0,41.7,58.2,5,7,12,5
+Machakos,laboratory,level_5,18,0.1,23.8,76.6,5,16,21,5
+Machakos,radiology,level_5,13,0.1,6.7,93.0,1,14,15,1
+Machakos,medical_officers,level_6,28,0.2,37.8,61.3,17,28,45,17
+Machakos,nursing,level_6,226,1.5,24.8,69.8,68,206,274,68
+Machakos,clinical_officers,level_6,57,0.4,30.8,72.3,24,54,78,24
+Machakos,pharmacists,level_6,21,0.1,12.0,89.9,3,22,25,3
+Machakos,laboratory,level_6,29,0.2,34.9,63.0,15,28,43,15
+Machakos,radiology,level_6,26,0.2,10.3,83.7,3,26,29,3
+Makueni,medical_officers,level_2,1,0.0,50.0,55.4,1,1,2,1
+Makueni,nursing,level_2,11,0.1,28.6,77.0,4,10,14,4
+Makueni,clinical_officers,level_2,3,0.0,25.0,71.7,1,3,4,1
+Makueni,pharmacists,level_2,1,0.0,0.0,57.5,0,1,1,0
+Makueni,laboratory,level_2,2,0.0,0.0,86.3,0,2,2,0
+Makueni,radiology,level_2,1,0.0,0.0,65.1,0,1,1,0
+Makueni,medical_officers,level_3,4,0.0,20.0,71.0,1,4,5,1
+Makueni,nursing,level_3,15,0.2,36.4,61.3,8,14,22,8
+Makueni,clinical_officers,level_3,9,0.1,0.0,89.4,0,8,8,0
+Makueni,pharmacists,level_3,3,0.0,0.0,81.4,0,3,3,0
+Makueni,laboratory,level_3,4,0.0,0.0,86.9,0,4,4,0
+Makueni,radiology,level_3,2,0.0,33.3,71.1,1,2,3,1
+Makueni,medical_officers,level_4,7,0.1,30.0,68.1,3,7,10,3
+Makueni,nursing,level_4,47,0.5,16.1,87.2,9,47,56,9
+Makueni,clinical_officers,level_4,11,0.1,33.3,66.4,5,10,15,5
+Makueni,pharmacists,level_4,3,0.0,25.0,86.0,1,3,4,1
+Makueni,laboratory,level_4,5,0.1,37.5,57.4,3,5,8,3
+Makueni,radiology,level_4,4,0.0,20.0,71.2,1,4,5,1
+Makueni,medical_officers,level_5,16,0.2,16.7,85.4,3,15,18,3
+Makueni,nursing,level_5,55,0.6,41.1,60.3,39,56,95,39
+Makueni,clinical_officers,level_5,15,0.2,37.5,61.0,9,15,24,9
+Makueni,pharmacists,level_5,8,0.1,11.1,91.5,1,8,9,1
+Makueni,laboratory,level_5,14,0.1,12.5,85.2,2,14,16,2
+Makueni,radiology,level_5,10,0.1,0.0,94.1,0,10,10,0
+Makueni,medical_officers,level_6,24,0.2,24.2,78.8,8,25,33,8
+Makueni,nursing,level_6,110,1.1,30.2,70.2,51,118,169,51
+Makueni,clinical_officers,level_6,45,0.5,29.4,70.4,20,48,68,20
+Makueni,pharmacists,level_6,12,0.1,38.1,58.0,8,13,21,8
+Makueni,laboratory,level_6,17,0.2,38.7,59.2,12,19,31,12
+Makueni,radiology,level_6,18,0.2,14.3,80.6,3,18,21,3
+Mandera,medical_officers,level_2,2,0.0,33.3,70.6,1,2,3,1
+Mandera,nursing,level_2,14,0.2,11.8,92.8,2,15,17,2
+Mandera,clinical_officers,level_2,3,0.0,25.0,66.4,1,3,4,1
+Mandera,pharmacists,level_2,1,0.0,0.0,75.3,0,1,1,0
+Mandera,laboratory,level_2,2,0.0,33.3,73.7,1,2,3,1
+Mandera,radiology,level_2,1,0.0,50.0,58.6,1,1,2,1
+Mandera,medical_officers,level_3,4,0.0,42.9,60.9,3,4,7,3
+Mandera,nursing,level_3,27,0.3,21.9,75.3,7,25,32,7
+Mandera,clinical_officers,level_3,9,0.1,20.0,84.1,2,8,10,2
+Mandera,pharmacists,level_3,3,0.0,0.0,80.9,0,3,3,0
+Mandera,laboratory,level_3,3,0.0,25.0,78.9,1,3,4,1
+Mandera,radiology,level_3,2,0.0,50.0,54.2,2,2,4,2
+Mandera,medical_officers,level_4,9,0.1,16.7,85.5,2,10,12,2
+Mandera,nursing,level_4,40,0.5,21.2,80.0,11,41,52,11
+Mandera,clinical_officers,level_4,18,0.2,15.0,85.4,3,17,20,3
+Mandera,pharmacists,level_4,3,0.0,40.0,68.7,2,3,5,2
+Mandera,laboratory,level_4,9,0.1,18.2,80.7,2,9,11,2
+Mandera,radiology,level_4,7,0.1,0.0,92.9,0,7,7,0
+Mandera,medical_officers,level_5,23,0.3,4.5,100.0,1,21,22,1
+Mandera,nursing,level_5,108,1.2,8.5,90.4,11,118,129,11
+Mandera,clinical_officers,level_5,31,0.4,8.1,85.9,3,34,37,3
+Mandera,pharmacists,level_5,11,0.1,15.4,77.7,2,11,13,2
+Mandera,laboratory,level_5,15,0.2,11.8,87.3,2,15,17,2
+Mandera,radiology,level_5,9,0.1,25.0,74.0,3,9,12,3
+Mandera,medical_officers,level_6,35,0.4,13.2,90.3,5,33,38,5
+Mandera,nursing,level_6,232,2.7,23.3,73.9,67,221,288,67
+Mandera,clinical_officers,level_6,53,0.6,30.8,68.3,24,54,78,24
+Mandera,pharmacists,level_6,19,0.2,28.0,73.0,7,18,25,7
+Mandera,laboratory,level_6,20,0.2,38.2,63.0,13,21,34,13
+Mandera,radiology,level_6,35,0.4,2.9,96.5,1,33,34,1
+Marsabit,medical_officers,level_2,1,0.0,0.0,78.6,0,1,1,0
+Marsabit,nursing,level_2,3,0.1,25.0,84.1,1,3,4,1
+Marsabit,clinical_officers,level_2,1,0.0,0.0,68.5,0,1,1,0
+Marsabit,pharmacists,level_2,1,0.0,0.0,88.8,0,1,1,0
+Marsabit,laboratory,level_2,1,0.0,0.0,56.4,0,1,1,0
+Marsabit,radiology,level_2,1,0.0,0.0,76.0,0,1,1,0
+Marsabit,medical_officers,level_3,1,0.0,0.0,95.1,0,1,1,0
+Marsabit,nursing,level_3,6,0.1,14.3,79.8,1,6,7,1
+Marsabit,clinical_officers,level_3,1,0.0,50.0,59.0,1,1,2,1
+Marsabit,pharmacists,level_3,1,0.0,0.0,70.3,0,1,1,0
+Marsabit,laboratory,level_3,1,0.0,0.0,74.4,0,1,1,0
+Marsabit,radiology,level_3,1,0.0,0.0,66.8,0,1,1,0
+Marsabit,medical_officers,level_4,2,0.0,33.3,62.6,1,2,3,1
+Marsabit,nursing,level_4,9,0.2,35.7,65.1,5,9,14,5
+Marsabit,clinical_officers,level_4,3,0.1,25.0,73.5,1,3,4,1
+Marsabit,pharmacists,level_4,1,0.0,0.0,69.7,0,1,1,0
+Marsabit,laboratory,level_4,2,0.0,0.0,85.0,0,2,2,0
+Marsabit,radiology,level_4,2,0.0,0.0,83.4,0,2,2,0
+Marsabit,medical_officers,level_5,4,0.1,33.3,69.1,2,4,6,2
+Marsabit,nursing,level_5,29,0.6,6.1,91.0,2,31,33,2
+Marsabit,clinical_officers,level_5,6,0.1,25.0,66.1,2,6,8,2
+Marsabit,pharmacists,level_5,3,0.1,0.0,94.4,0,3,3,0
+Marsabit,laboratory,level_5,3,0.1,25.0,79.2,1,3,4,1
+Marsabit,radiology,level_5,4,0.1,0.0,93.3,0,4,4,0
+Marsabit,medical_officers,level_6,8,0.2,38.5,59.2,5,8,13,5
+Marsabit,nursing,level_6,46,1.0,40.0,62.5,28,42,70,28
+Marsabit,clinical_officers,level_6,12,0.3,27.8,69.4,5,13,18,5
+Marsabit,pharmacists,level_6,5,0.1,16.7,78.7,1,5,6,1
+Marsabit,laboratory,level_6,8,0.2,0.0,97.4,0,8,8,0
+Marsabit,radiology,level_6,4,0.1,33.3,65.2,2,4,6,2
+Meru,medical_officers,level_2,3,0.0,40.0,69.9,2,3,5,2
+Meru,nursing,level_2,16,0.1,22.7,72.4,5,17,22,5
+Meru,clinical_officers,level_2,5,0.0,37.5,63.4,3,5,8,3
+Meru,pharmacists,level_2,1,0.0,50.0,55.1,1,1,2,1
+Meru,laboratory,level_2,3,0.0,25.0,81.1,1,3,4,1
+Meru,radiology,level_2,2,0.0,33.3,72.8,1,2,3,1
+Meru,medical_officers,level_3,6,0.0,33.3,69.7,3,6,9,3
+Meru,nursing,level_3,25,0.2,44.2,54.1,19,24,43,19
+Meru,clinical_officers,level_3,9,0.1,33.3,62.0,5,10,15,5
+Meru,pharmacists,level_3,3,0.0,40.0,66.8,2,3,5,2
+Meru,laboratory,level_3,7,0.0,14.3,83.0,1,6,7,1
+Meru,radiology,level_3,4,0.0,33.3,72.0,2,4,6,2
+Meru,medical_officers,level_4,13,0.1,33.3,69.9,6,12,18,6
+Meru,nursing,level_4,90,0.6,16.3,85.8,17,87,104,17
+Meru,clinical_officers,level_4,23,0.1,24.2,77.3,8,25,33,8
+Meru,pharmacists,level_4,7,0.0,11.1,78.5,1,8,9,1
+Meru,laboratory,level_4,10,0.1,28.6,70.2,4,10,14,4
+Meru,radiology,level_4,7,0.0,22.2,79.3,2,7,9,2
+Meru,medical_officers,level_5,28,0.2,29.3,69.0,12,29,41,12
+Meru,nursing,level_5,131,0.8,31.0,64.1,61,136,197,61
+Meru,clinical_officers,level_5,38,0.2,34.4,60.0,21,40,61,21
+Meru,pharmacists,level_5,13,0.1,25.0,72.0,4,12,16,4
+Meru,laboratory,level_5,21,0.1,20.0,78.8,5,20,25,5
+Meru,radiology,level_5,12,0.1,40.0,58.6,8,12,20,8
+Meru,medical_officers,level_6,68,0.4,22.2,73.0,18,63,81,18
+Meru,nursing,level_6,256,1.6,38.3,57.9,167,269,436,167
+Meru,clinical_officers,level_6,60,0.4,38.2,59.0,39,63,102,39
+Meru,pharmacists,level_6,28,0.2,30.8,68.9,12,27,39,12
+Meru,laboratory,level_6,30,0.2,35.4,61.2,17,31,48,17
+Meru,radiology,level_6,47,0.3,9.8,94.2,5,46,51,5
+Migori,medical_officers,level_2,3,0.0,0.0,85.8,0,3,3,0
+Migori,nursing,level_2,11,0.1,36.8,67.9,7,12,19,7
+Migori,clinical_officers,level_2,3,0.0,40.0,64.6,2,3,5,2
+Migori,pharmacists,level_2,2,0.0,0.0,96.9,0,2,2,0
+Migori,laboratory,level_2,2,0.0,33.3,57.1,1,2,3,1
+Migori,radiology,level_2,1,0.0,50.0,55.1,1,1,2,1
+Migori,medical_officers,level_3,4,0.0,42.9,62.4,3,4,7,3
+Migori,nursing,level_3,29,0.3,28.2,70.5,11,28,39,11
+Migori,clinical_officers,level_3,7,0.1,38.5,58.0,5,8,13,5
+Migori,pharmacists,level_3,2,0.0,33.3,70.5,1,2,3,1
+Migori,laboratory,level_3,5,0.0,16.7,83.9,1,5,6,1
+Migori,radiology,level_3,3,0.0,25.0,72.8,1,3,4,1
+Migori,medical_officers,level_4,11,0.1,23.1,70.1,3,10,13,3
+Migori,nursing,level_4,53,0.5,38.1,57.9,32,52,84,32
+Migori,clinical_officers,level_4,18,0.2,37.0,63.2,10,17,27,10
+Migori,pharmacists,level_4,5,0.0,37.5,63.5,3,5,8,3
+Migori,laboratory,level_4,13,0.1,7.7,91.9,1,12,13,1
+Migori,radiology,level_4,9,0.1,11.1,88.0,1,8,9,1
+Migori,medical_officers,level_5,22,0.2,11.1,82.9,3,24,27,3
+Migori,nursing,level_5,153,1.4,14.0,85.9,24,148,172,24
+Migori,clinical_officers,level_5,31,0.3,26.1,70.6,12,34,46,12
+Migori,pharmacists,level_5,9,0.1,25.0,75.1,3,9,12,3
+Migori,laboratory,level_5,27,0.2,3.8,96.3,1,25,26,1
+Migori,radiology,level_5,11,0.1,26.7,73.3,4,11,15,4
+Migori,medical_officers,level_6,61,0.5,4.8,95.4,3,60,63,3
+Migori,nursing,level_6,221,2.0,40.6,55.1,142,208,350,142
+Migori,clinical_officers,level_6,67,0.6,12.8,85.3,10,68,78,10
+Migori,pharmacists,level_6,27,0.2,13.3,80.5,4,26,30,4
+Migori,laboratory,level_6,33,0.3,8.1,88.8,3,34,37,3
+Migori,radiology,level_6,21,0.2,40.5,59.6,15,22,37,15
+Mombasa,medical_officers,level_2,3,0.0,25.0,75.3,1,3,4,1
+Mombasa,nursing,level_2,12,0.1,13.3,79.5,2,13,15,2
+Mombasa,clinical_officers,level_2,4,0.0,33.3,62.7,2,4,6,2
+Mombasa,pharmacists,level_2,1,0.0,50.0,61.2,1,1,2,1
+Mombasa,laboratory,level_2,2,0.0,33.3,64.6,1,2,3,1
+Mombasa,radiology,level_2,2,0.0,0.0,77.0,0,2,2,0
+Mombasa,medical_officers,level_3,6,0.1,0.0,89.3,0,6,6,0
+Mombasa,nursing,level_3,25,0.2,38.5,61.3,15,24,39,15
+Mombasa,clinical_officers,level_3,9,0.1,25.0,70.1,3,9,12,3
+Mombasa,pharmacists,level_3,3,0.0,25.0,67.8,1,3,4,1
+Mombasa,laboratory,level_3,4,0.0,20.0,80.1,1,4,5,1
+Mombasa,radiology,level_3,3,0.0,25.0,69.9,1,3,4,1
+Mombasa,medical_officers,level_4,11,0.1,16.7,87.8,2,10,12,2
+Mombasa,nursing,level_4,57,0.5,11.1,81.8,7,56,63,7
+Mombasa,clinical_officers,level_4,15,0.1,28.6,70.3,6,15,21,6
+Mombasa,pharmacists,level_4,4,0.0,33.3,65.3,2,4,6,2
+Mombasa,laboratory,level_4,10,0.1,8.3,92.3,1,11,12,1
+Mombasa,radiology,level_4,5,0.0,16.7,88.2,1,5,6,1
+Mombasa,medical_officers,level_5,26,0.2,21.9,78.4,7,25,32,7
+Mombasa,nursing,level_5,114,0.9,20.8,81.8,30,114,144,30
+Mombasa,clinical_officers,level_5,38,0.3,16.7,84.9,7,35,42,7
+Mombasa,pharmacists,level_5,13,0.1,25.0,77.9,4,12,16,4
+Mombasa,laboratory,level_5,20,0.2,8.3,89.7,2,22,24,2
+Mombasa,radiology,level_5,13,0.1,22.2,76.7,4,14,18,4
+Mombasa,medical_officers,level_6,54,0.4,6.3,98.4,4,59,63,4
+Mombasa,nursing,level_6,222,1.9,13.0,82.4,31,208,239,31
+Mombasa,clinical_officers,level_6,80,0.7,7.8,91.3,7,83,90,7
+Mombasa,pharmacists,level_6,17,0.1,33.3,62.7,8,16,24,8
+Mombasa,laboratory,level_6,40,0.3,18.0,78.4,9,41,50,9
+Mombasa,radiology,level_6,24,0.2,13.8,80.5,4,25,29,4
+Nairobi,medical_officers,level_2,6,0.0,33.3,63.0,3,6,9,3
+Nairobi,nursing,level_2,33,0.1,36.4,58.4,20,35,55,20
+Nairobi,clinical_officers,level_2,8,0.0,43.8,55.0,7,9,16,7
+Nairobi,pharmacists,level_2,3,0.0,40.0,70.6,2,3,5,2
+Nairobi,laboratory,level_2,5,0.0,37.5,62.4,3,5,8,3
+Nairobi,radiology,level_2,5,0.0,16.7,73.9,1,5,6,1
+Nairobi,medical_officers,level_3,13,0.0,12.5,84.9,2,14,16,2
+Nairobi,nursing,level_3,43,0.1,44.4,53.1,36,45,81,36
+Nairobi,clinical_officers,level_3,22,0.1,20.7,76.6,6,23,29,6
+Nairobi,pharmacists,level_3,6,0.0,40.0,54.1,4,6,10,4
+Nairobi,laboratory,level_3,13,0.0,18.8,83.7,3,13,16,3
+Nairobi,radiology,level_3,6,0.0,22.2,75.9,2,7,9,2
+Nairobi,medical_officers,level_4,44,0.1,4.7,90.2,2,41,43,2
+Nairobi,nursing,level_4,156,0.4,21.2,82.6,44,164,208,44
+Nairobi,clinical_officers,level_4,49,0.1,20.0,81.1,12,48,60,12
+Nairobi,pharmacists,level_4,13,0.0,27.8,73.9,5,13,18,5
+Nairobi,laboratory,level_4,23,0.1,21.9,79.1,7,25,32,7
+Nairobi,radiology,level_4,19,0.0,14.3,88.3,3,18,21,3
+Nairobi,medical_officers,level_5,69,0.2,16.7,80.2,14,70,84,14
+Nairobi,nursing,level_5,219,0.5,34.9,63.5,123,229,352,123
+Nairobi,clinical_officers,level_5,70,0.2,40.0,59.4,48,72,120,48
+Nairobi,pharmacists,level_5,38,0.1,10.3,87.0,4,35,39,4
+Nairobi,laboratory,level_5,58,0.1,5.3,96.1,3,54,57,3
+Nairobi,radiology,level_5,46,0.1,4.3,96.0,2,45,47,2
+Nairobi,medical_officers,level_6,105,0.2,20.0,82.7,25,100,125,25
+Nairobi,nursing,level_6,520,1.2,35.5,63.2,287,521,808,287
+Nairobi,clinical_officers,level_6,135,0.3,34.2,65.9,76,146,222,76
+Nairobi,pharmacists,level_6,46,0.1,34.8,64.8,23,43,66,23
+Nairobi,laboratory,level_6,95,0.2,19.7,79.5,25,102,127,25
+Nairobi,radiology,level_6,77,0.2,3.6,100.0,3,81,84,3
+Nakuru,medical_officers,level_2,4,0.0,33.3,66.7,2,4,6,2
+Nakuru,nursing,level_2,22,0.1,37.1,61.4,13,22,35,13
+Nakuru,clinical_officers,level_2,6,0.0,33.3,60.9,3,6,9,3
+Nakuru,pharmacists,level_2,2,0.0,0.0,80.0,0,2,2,0
+Nakuru,laboratory,level_2,3,0.0,25.0,80.0,1,3,4,1
+Nakuru,radiology,level_2,2,0.0,33.3,62.3,1,2,3,1
+Nakuru,medical_officers,level_3,13,0.1,7.7,96.5,1,12,13,1
+Nakuru,nursing,level_3,45,0.2,10.0,84.1,5,45,50,5
+Nakuru,clinical_officers,level_3,14,0.1,6.2,91.0,1,15,16,1
+Nakuru,pharmacists,level_3,3,0.0,25.0,76.6,1,3,4,1
+Nakuru,laboratory,level_3,7,0.0,22.2,69.3,2,7,9,2
+Nakuru,radiology,level_3,5,0.0,16.7,86.4,1,5,6,1
+Nakuru,medical_officers,level_4,16,0.1,10.5,88.8,2,17,19,2
+Nakuru,nursing,level_4,83,0.4,18.3,85.5,19,85,104,19
+Nakuru,clinical_officers,level_4,20,0.1,42.4,60.0,14,19,33,14
+Nakuru,pharmacists,level_4,9,0.0,11.1,78.8,1,8,9,1
+Nakuru,laboratory,level_4,11,0.1,33.3,59.5,6,12,18,6
+Nakuru,radiology,level_4,9,0.0,40.0,59.6,6,9,15,6
+Nakuru,medical_officers,level_5,39,0.2,14.3,84.1,7,42,49,7
+Nakuru,nursing,level_5,169,0.8,39.8,59.0,102,154,256,102
+Nakuru,clinical_officers,level_5,50,0.2,31.4,64.5,22,48,70,22
+Nakuru,pharmacists,level_5,20,0.1,5.0,100.0,1,19,20,1
+Nakuru,laboratory,level_5,31,0.1,6.5,92.2,2,29,31,2
+Nakuru,radiology,level_5,16,0.1,37.5,61.7,9,15,24,9
+Nakuru,medical_officers,level_6,58,0.3,33.7,63.4,29,57,86,29
+Nakuru,nursing,level_6,447,2.1,12.6,86.6,60,418,478,60
+Nakuru,clinical_officers,level_6,116,0.5,3.1,89.9,4,124,128,4
+Nakuru,pharmacists,level_6,33,0.2,14.3,86.2,6,36,42,6
+Nakuru,laboratory,level_6,40,0.2,34.5,65.0,19,36,55,19
+Nakuru,radiology,level_6,35,0.2,17.8,85.0,8,37,45,8
+Nandi,medical_officers,level_2,2,0.0,0.0,88.2,0,2,2,0
+Nandi,nursing,level_2,9,0.1,11.1,95.1,1,8,9,1
+Nandi,clinical_officers,level_2,2,0.0,33.3,58.2,1,2,3,1
+Nandi,pharmacists,level_2,1,0.0,0.0,81.8,0,1,1,0
+Nandi,laboratory,level_2,1,0.0,0.0,54.5,0,1,1,0
+Nandi,radiology,level_2,1,0.0,0.0,89.1,0,1,1,0
+Nandi,medical_officers,level_3,2,0.0,50.0,58.5,2,2,4,2
+Nandi,nursing,level_3,12,0.2,21.4,71.8,3,11,14,3
+Nandi,clinical_officers,level_3,4,0.1,20.0,85.8,1,4,5,1
+Nandi,pharmacists,level_3,1,0.0,0.0,83.0,0,1,1,0
+Nandi,laboratory,level_3,2,0.0,0.0,93.0,0,2,2,0
+Nandi,radiology,level_3,1,0.0,50.0,70.0,1,1,2,1
+Nandi,medical_officers,level_4,6,0.1,14.3,79.6,1,6,7,1
+Nandi,nursing,level_4,25,0.3,19.4,79.1,6,25,31,6
+Nandi,clinical_officers,level_4,6,0.1,33.3,68.4,3,6,9,3
+Nandi,pharmacists,level_4,2,0.0,33.3,66.9,1,2,3,1
+Nandi,laboratory,level_4,4,0.1,33.3,59.2,2,4,6,2
+Nandi,radiology,level_4,4,0.1,0.0,93.6,0,4,4,0
+Nandi,medical_officers,level_5,9,0.1,28.6,71.1,4,10,14,4
+Nandi,nursing,level_5,52,0.7,16.9,80.2,10,49,59,10
+Nandi,clinical_officers,level_5,19,0.2,17.4,79.3,4,19,23,4
+Nandi,pharmacists,level_5,4,0.1,33.3,66.2,2,4,6,2
+Nandi,laboratory,level_5,6,0.1,33.3,69.6,3,6,9,3
+Nandi,radiology,level_5,6,0.1,12.5,86.6,1,7,8,1
+Nandi,medical_officers,level_6,27,0.4,3.4,100.0,1,28,29,1
+Nandi,nursing,level_6,100,1.3,28.8,73.2,40,99,139,40
+Nandi,clinical_officers,level_6,34,0.4,18.6,84.0,8,35,43,8
+Nandi,pharmacists,level_6,11,0.1,9.1,80.7,1,10,11,1
+Nandi,laboratory,level_6,15,0.2,30.4,71.1,7,16,23,7
+Nandi,radiology,level_6,16,0.2,11.1,91.5,2,16,18,2
+Narok,medical_officers,level_2,1,0.0,50.0,58.2,1,1,2,1
+Narok,nursing,level_2,10,0.1,23.1,80.2,3,10,13,3
+Narok,clinical_officers,level_2,3,0.0,25.0,74.4,1,3,4,1
+Narok,pharmacists,level_2,1,0.0,0.0,62.5,0,1,1,0
+Narok,laboratory,level_2,1,0.0,50.0,63.3,1,1,2,1
+Narok,radiology,level_2,1,0.0,0.0,94.0,0,1,1,0
+Narok,medical_officers,level_3,4,0.0,33.3,69.5,2,4,6,2
+Narok,nursing,level_3,22,0.2,16.7,86.0,4,20,24,4
+Narok,clinical_officers,level_3,8,0.1,0.0,97.6,0,7,7,0
+Narok,pharmacists,level_3,2,0.0,33.3,61.1,1,2,3,1
+Narok,laboratory,level_3,3,0.0,25.0,67.1,1,3,4,1
+Narok,radiology,level_3,2,0.0,33.3,74.2,1,2,3,1
+Narok,medical_officers,level_4,9,0.1,10.0,83.3,1,9,10,1
+Narok,nursing,level_4,35,0.4,25.5,69.1,12,35,47,12
+Narok,clinical_officers,level_4,13,0.1,29.4,71.2,5,12,17,5
+Narok,pharmacists,level_4,4,0.0,20.0,85.9,1,4,5,1
+Narok,laboratory,level_4,7,0.1,22.2,76.0,2,7,9,2
+Narok,radiology,level_4,5,0.1,28.6,74.4,2,5,7,2
+Narok,medical_officers,level_5,13,0.1,40.9,56.5,9,13,22,9
+Narok,nursing,level_5,95,1.0,23.7,71.8,31,100,131,31
+Narok,clinical_officers,level_5,28,0.3,6.2,93.4,2,30,32,2
+Narok,pharmacists,level_5,12,0.1,0.0,95.2,0,11,11,0
+Narok,laboratory,level_5,8,0.1,30.8,65.7,4,9,13,4
+Narok,radiology,level_5,7,0.1,30.0,66.7,3,7,10,3
+Narok,medical_officers,level_6,30,0.3,23.7,71.7,9,29,38,9
+Narok,nursing,level_6,128,1.3,34.4,60.5,65,124,189,65
+Narok,clinical_officers,level_6,57,0.6,3.6,89.5,2,53,55,2
+Narok,pharmacists,level_6,21,0.2,17.4,80.0,4,19,23,4
+Narok,laboratory,level_6,31,0.3,15.8,78.2,6,32,38,6
+Narok,radiology,level_6,19,0.2,5.0,91.0,1,19,20,1
+Nyamira,medical_officers,level_2,2,0.0,0.0,84.0,0,2,2,0
+Nyamira,nursing,level_2,6,0.1,22.2,79.4,2,7,9,2
+Nyamira,clinical_officers,level_2,2,0.0,50.0,56.6,2,2,4,2
+Nyamira,pharmacists,level_2,1,0.0,0.0,92.7,0,1,1,0
+Nyamira,laboratory,level_2,1,0.0,50.0,62.3,1,1,2,1
+Nyamira,radiology,level_2,1,0.0,0.0,59.4,0,1,1,0
+Nyamira,medical_officers,level_3,3,0.0,25.0,75.1,1,3,4,1
+Nyamira,nursing,level_3,13,0.2,36.4,61.1,8,14,22,8
+Nyamira,clinical_officers,level_3,5,0.1,28.6,68.4,2,5,7,2
+Nyamira,pharmacists,level_3,1,0.0,50.0,57.6,1,1,2,1
+Nyamira,laboratory,level_3,2,0.0,50.0,56.5,2,2,4,2
+Nyamira,radiology,level_3,1,0.0,50.0,72.8,1,1,2,1
+Nyamira,medical_officers,level_4,8,0.1,0.0,87.3,0,8,8,0
+Nyamira,nursing,level_4,39,0.6,10.6,83.8,5,42,47,5
+Nyamira,clinical_officers,level_4,8,0.1,18.2,87.1,2,9,11,2
+Nyamira,pharmacists,level_4,2,0.0,33.3,72.5,1,2,3,1
+Nyamira,laboratory,level_4,4,0.1,33.3,70.6,2,4,6,2
+Nyamira,radiology,level_4,4,0.1,20.0,85.5,1,4,5,1
+Nyamira,medical_officers,level_5,15,0.2,22.2,74.3,4,14,18,4
+Nyamira,nursing,level_5,62,1.0,29.0,69.2,27,66,93,27
+Nyamira,clinical_officers,level_5,12,0.2,40.9,58.6,9,13,22,9
+Nyamira,pharmacists,level_5,7,0.1,12.5,91.3,1,7,8,1
+Nyamira,laboratory,level_5,9,0.1,30.8,64.4,4,9,13,4
+Nyamira,radiology,level_5,7,0.1,30.0,74.0,3,7,10,3
+Nyamira,medical_officers,level_6,23,0.4,13.8,88.3,4,25,29,4
+Nyamira,nursing,level_6,90,1.5,37.7,64.0,55,91,146,55
+Nyamira,clinical_officers,level_6,41,0.7,11.1,83.2,5,40,45,5
+Nyamira,pharmacists,level_6,13,0.2,20.0,79.5,3,12,15,3
+Nyamira,laboratory,level_6,21,0.3,0.0,98.4,0,21,21,0
+Nyamira,radiology,level_6,13,0.2,36.4,58.2,8,14,22,8
+Nyandarua,medical_officers,level_2,2,0.0,0.0,89.2,0,2,2,0
+Nyandarua,nursing,level_2,9,0.1,25.0,79.1,3,9,12,3
+Nyandarua,clinical_officers,level_2,2,0.0,33.3,53.4,1,2,3,1
+Nyandarua,pharmacists,level_2,1,0.0,0.0,56.6,0,1,1,0
+Nyandarua,laboratory,level_2,1,0.0,50.0,60.0,1,1,2,1
+Nyandarua,radiology,level_2,1,0.0,0.0,72.6,0,1,1,0
+Nyandarua,medical_officers,level_3,2,0.0,50.0,62.0,2,2,4,2
+Nyandarua,nursing,level_3,14,0.2,35.0,64.9,7,13,20,7
+Nyandarua,clinical_officers,level_3,5,0.1,16.7,75.0,1,5,6,1
+Nyandarua,pharmacists,level_3,2,0.0,0.0,72.5,0,2,2,0
+Nyandarua,laboratory,level_3,3,0.0,0.0,85.9,0,3,3,0
+Nyandarua,radiology,level_3,1,0.0,50.0,63.3,1,1,2,1
+Nyandarua,medical_officers,level_4,5,0.1,37.5,66.0,3,5,8,3
+Nyandarua,nursing,level_4,23,0.4,33.3,66.6,12,24,36,12
+Nyandarua,clinical_officers,level_4,8,0.1,27.3,73.7,3,8,11,3
+Nyandarua,pharmacists,level_4,2,0.0,50.0,62.4,2,2,4,2
+Nyandarua,laboratory,level_4,5,0.1,0.0,95.0,0,6,6,0
+Nyandarua,radiology,level_4,3,0.0,40.0,59.2,2,3,5,2
+Nyandarua,medical_officers,level_5,15,0.2,17.6,74.5,3,14,17,3
+Nyandarua,nursing,level_5,89,1.4,2.2,93.6,2,87,89,2
+Nyandarua,clinical_officers,level_5,15,0.2,34.8,65.1,8,15,23,8
+Nyandarua,pharmacists,level_5,8,0.1,11.1,81.8,1,8,9,1
+Nyandarua,laboratory,level_5,11,0.2,7.7,94.4,1,12,13,1
+Nyandarua,radiology,level_5,9,0.1,11.1,80.1,1,8,9,1
+Nyandarua,medical_officers,level_6,26,0.4,24.2,79.4,8,25,33,8
+Nyandarua,nursing,level_6,148,2.3,18.9,80.1,32,137,169,32
+Nyandarua,clinical_officers,level_6,30,0.5,20.0,75.4,8,32,40,8
+Nyandarua,pharmacists,level_6,10,0.2,35.7,61.4,5,9,14,5
+Nyandarua,laboratory,level_6,18,0.3,21.7,75.0,5,18,23,5
+Nyandarua,radiology,level_6,14,0.2,33.3,68.8,7,14,21,7
+Nyeri,medical_officers,level_2,3,0.0,25.0,71.2,1,3,4,1
+Nyeri,nursing,level_2,14,0.1,25.0,73.1,5,15,20,5
+Nyeri,clinical_officers,level_2,3,0.0,25.0,86.5,1,3,4,1
+Nyeri,pharmacists,level_2,1,0.0,50.0,58.2,1,1,2,1
+Nyeri,laboratory,level_2,2,0.0,33.3,51.2,1,2,3,1
+Nyeri,radiology,level_2,2,0.0,0.0,74.8,0,2,2,0
+Nyeri,medical_officers,level_3,5,0.1,37.5,61.7,3,5,8,3
+Nyeri,nursing,level_3,28,0.3,19.4,74.7,7,29,36,7
+Nyeri,clinical_officers,level_3,7,0.1,22.2,76.0,2,7,9,2
+Nyeri,pharmacists,level_3,2,0.0,33.3,72.1,1,2,3,1
+Nyeri,laboratory,level_3,4,0.0,33.3,68.5,2,4,6,2
+Nyeri,radiology,level_3,4,0.0,0.0,87.1,0,4,4,0
+Nyeri,medical_officers,level_4,8,0.1,18.2,74.9,2,9,11,2
+Nyeri,nursing,level_4,34,0.4,36.7,59.8,22,38,60,22
+Nyeri,clinical_officers,level_4,15,0.2,34.8,64.3,8,15,23,8
+Nyeri,pharmacists,level_4,5,0.1,28.6,66.6,2,5,7,2
+Nyeri,laboratory,level_4,10,0.1,23.1,68.2,3,10,13,3
+Nyeri,radiology,level_4,7,0.1,12.5,92.3,1,7,8,1
+Nyeri,medical_officers,level_5,21,0.2,29.0,71.6,9,22,31,9
+Nyeri,nursing,level_5,150,1.6,7.4,85.5,12,150,162,12
+Nyeri,clinical_officers,level_5,36,0.4,25.0,74.1,11,33,44,11
+Nyeri,pharmacists,level_5,11,0.1,9.1,86.5,1,10,11,1
+Nyeri,laboratory,level_5,13,0.1,35.0,62.2,7,13,20,7
+Nyeri,radiology,level_5,15,0.2,6.7,92.3,1,14,15,1
+Nyeri,medical_officers,level_6,45,0.5,15.1,82.4,8,45,53,8
+Nyeri,nursing,level_6,245,2.6,2.9,91.6,8,271,279,8
+Nyeri,clinical_officers,level_6,97,1.0,8.1,96.7,8,91,99,8
+Nyeri,pharmacists,level_6,17,0.2,33.3,69.3,9,18,27,9
+Nyeri,laboratory,level_6,33,0.3,29.2,69.9,14,34,48,14
+Nyeri,radiology,level_6,27,0.3,27.0,68.8,10,27,37,10
+Samburu,medical_officers,level_2,1,0.0,0.0,57.6,0,1,1,0
+Samburu,nursing,level_2,3,0.1,40.0,58.5,2,3,5,2
+Samburu,clinical_officers,level_2,1,0.0,0.0,80.2,0,1,1,0
+Samburu,pharmacists,level_2,1,0.0,0.0,79.4,0,1,1,0
+Samburu,laboratory,level_2,1,0.0,0.0,72.8,0,1,1,0
+Samburu,radiology,level_2,1,0.0,0.0,55.3,0,1,1,0
+Samburu,medical_officers,level_3,1,0.0,0.0,78.4,0,1,1,0
+Samburu,nursing,level_3,6,0.2,33.3,63.4,3,6,9,3
+Samburu,clinical_officers,level_3,2,0.1,0.0,91.6,0,2,2,0
+Samburu,pharmacists,level_3,1,0.0,0.0,64.9,0,1,1,0
+Samburu,laboratory,level_3,1,0.0,0.0,56.1,0,1,1,0
+Samburu,radiology,level_3,1,0.0,0.0,70.8,0,1,1,0
+Samburu,medical_officers,level_4,3,0.1,25.0,90.5,1,3,4,1
+Samburu,nursing,level_4,18,0.6,19.0,80.8,4,17,21,4
+Samburu,clinical_officers,level_4,5,0.2,16.7,80.1,1,5,6,1
+Samburu,pharmacists,level_4,2,0.1,0.0,85.8,0,2,2,0
+Samburu,laboratory,level_4,2,0.1,33.3,74.7,1,2,3,1
+Samburu,radiology,level_4,2,0.1,0.0,91.3,0,2,2,0
+Samburu,medical_officers,level_5,8,0.3,0.0,94.3,0,7,7,0
+Samburu,nursing,level_5,23,0.7,26.7,71.4,8,22,30,8
+Samburu,clinical_officers,level_5,8,0.3,18.2,81.2,2,9,11,2
+Samburu,pharmacists,level_5,3,0.1,0.0,98.1,0,3,3,0
+Samburu,laboratory,level_5,4,0.1,33.3,58.3,2,4,6,2
+Samburu,radiology,level_5,3,0.1,25.0,74.0,1,3,4,1
+Samburu,medical_officers,level_6,13,0.4,13.3,84.4,2,13,15,2
+Samburu,nursing,level_6,66,2.1,1.4,98.3,1,69,70,1
+Samburu,clinical_officers,level_6,12,0.4,33.3,61.5,6,12,18,6
+Samburu,pharmacists,level_6,5,0.2,16.7,86.0,1,5,6,1
+Samburu,laboratory,level_6,7,0.2,36.4,63.9,4,7,11,4
+Samburu,radiology,level_6,6,0.2,33.3,61.6,3,6,9,3
+Siaya,medical_officers,level_2,4,0.0,0.0,91.7,0,4,4,0
+Siaya,nursing,level_2,16,0.2,31.8,65.0,7,15,22,7
+Siaya,clinical_officers,level_2,5,0.1,16.7,79.1,1,5,6,1
+Siaya,pharmacists,level_2,2,0.0,0.0,86.0,0,2,2,0
+Siaya,laboratory,level_2,3,0.0,0.0,87.2,0,3,3,0
+Siaya,radiology,level_2,2,0.0,0.0,75.1,0,2,2,0
+Siaya,medical_officers,level_3,7,0.1,12.5,93.6,1,7,8,1
+Siaya,nursing,level_3,36,0.4,7.5,92.7,3,37,40,3
+Siaya,clinical_officers,level_3,7,0.1,30.0,69.8,3,7,10,3
+Siaya,pharmacists,level_3,3,0.0,0.0,92.4,0,3,3,0
+Siaya,laboratory,level_3,5,0.1,0.0,90.5,0,5,5,0
+Siaya,radiology,level_3,3,0.0,25.0,63.0,1,3,4,1
+Siaya,medical_officers,level_4,9,0.1,41.2,56.6,7,10,17,7
+Siaya,nursing,level_4,57,0.6,41.9,57.3,39,54,93,39
+Siaya,clinical_officers,level_4,19,0.2,4.8,96.8,1,20,21,1
+Siaya,pharmacists,level_4,6,0.1,25.0,82.8,2,6,8,2
+Siaya,laboratory,level_4,8,0.1,33.3,68.0,4,8,12,4
+Siaya,radiology,level_4,7,0.1,12.5,88.5,1,7,8,1
+Siaya,medical_officers,level_5,18,0.2,39.3,62.7,11,17,28,11
+Siaya,nursing,level_5,141,1.4,16.2,82.7,28,145,173,28
+Siaya,clinical_officers,level_5,29,0.3,32.6,63.3,14,29,43,14
+Siaya,pharmacists,level_5,11,0.1,33.3,64.1,5,10,15,5
+Siaya,laboratory,level_5,24,0.2,4.2,99.6,1,23,24,1
+Siaya,radiology,level_5,17,0.2,5.3,93.3,1,18,19,1
+Siaya,medical_officers,level_6,32,0.3,34.0,61.3,16,31,47,16
+Siaya,nursing,level_6,271,2.7,3.7,94.4,11,287,298,11
+Siaya,clinical_officers,level_6,71,0.7,23.6,72.9,21,68,89,21
+Siaya,pharmacists,level_6,17,0.2,25.0,70.8,6,18,24,6
+Siaya,laboratory,level_6,34,0.3,40.7,61.6,22,32,54,22
+Siaya,radiology,level_6,24,0.2,6.9,88.6,2,27,29,2
+Taita Taveta,medical_officers,level_2,1,0.0,0.0,70.8,0,1,1,0
+Taita Taveta,nursing,level_2,3,0.1,50.0,56.3,3,3,6,3
+Taita Taveta,clinical_officers,level_2,1,0.0,50.0,57.9,1,1,2,1
+Taita Taveta,pharmacists,level_2,1,0.0,0.0,72.0,0,1,1,0
+Taita Taveta,laboratory,level_2,1,0.0,0.0,54.3,0,1,1,0
+Taita Taveta,radiology,level_2,1,0.0,0.0,61.1,0,1,1,0
+Taita Taveta,medical_officers,level_3,1,0.0,50.0,59.7,1,1,2,1
+Taita Taveta,nursing,level_3,9,0.3,35.7,65.4,5,9,14,5
+Taita Taveta,clinical_officers,level_3,4,0.1,0.0,91.6,0,4,4,0
+Taita Taveta,pharmacists,level_3,1,0.0,0.0,83.2,0,1,1,0
+Taita Taveta,laboratory,level_3,2,0.1,0.0,80.7,0,2,2,0
+Taita Taveta,radiology,level_3,2,0.1,0.0,76.2,0,2,2,0
+Taita Taveta,medical_officers,level_4,4,0.1,0.0,89.6,0,4,4,0
+Taita Taveta,nursing,level_4,21,0.6,8.0,95.2,2,23,25,2
+Taita Taveta,clinical_officers,level_4,8,0.2,22.2,77.9,2,7,9,2
+Taita Taveta,pharmacists,level_4,1,0.0,50.0,60.6,1,1,2,1
+Taita Taveta,laboratory,level_4,3,0.1,25.0,66.7,1,3,4,1
+Taita Taveta,radiology,level_4,2,0.1,33.3,68.2,1,2,3,1
+Taita Taveta,medical_officers,level_5,5,0.1,40.0,60.3,4,6,10,4
+Taita Taveta,nursing,level_5,51,1.5,12.3,86.2,7,50,57,7
+Taita Taveta,clinical_officers,level_5,15,0.4,6.2,97.8,1,15,16,1
+Taita Taveta,pharmacists,level_5,4,0.1,20.0,82.5,1,4,5,1
+Taita Taveta,laboratory,level_5,8,0.2,0.0,95.7,0,8,8,0
+Taita Taveta,radiology,level_5,4,0.1,33.3,72.1,2,4,6,2
+Taita Taveta,medical_officers,level_6,14,0.4,12.5,91.2,2,14,16,2
+Taita Taveta,nursing,level_6,64,1.9,32.6,66.1,28,58,86,28
+Taita Taveta,clinical_officers,level_6,23,0.7,23.3,79.0,7,23,30,7
+Taita Taveta,pharmacists,level_6,9,0.3,20.0,75.3,2,8,10,2
+Taita Taveta,laboratory,level_6,11,0.3,8.3,93.2,1,11,12,1
+Taita Taveta,radiology,level_6,9,0.3,9.1,88.4,1,10,11,1
+Tana River,medical_officers,level_2,1,0.0,0.0,58.6,0,1,1,0
+Tana River,nursing,level_2,2,0.1,33.3,77.8,1,2,3,1
+Tana River,clinical_officers,level_2,1,0.0,0.0,92.6,0,1,1,0
+Tana River,pharmacists,level_2,1,0.0,0.0,76.5,0,1,1,0
+Tana River,laboratory,level_2,1,0.0,0.0,60.6,0,1,1,0
+Tana River,radiology,level_2,1,0.0,0.0,79.9,0,1,1,0
+Tana River,medical_officers,level_3,1,0.0,0.0,78.9,0,1,1,0
+Tana River,nursing,level_3,4,0.1,42.9,55.4,3,4,7,3
+Tana River,clinical_officers,level_3,2,0.1,0.0,77.8,0,2,2,0
+Tana River,pharmacists,level_3,1,0.0,0.0,97.4,0,1,1,0
+Tana River,laboratory,level_3,1,0.0,0.0,76.1,0,1,1,0
+Tana River,radiology,level_3,1,0.0,0.0,92.0,0,1,1,0
+Tana River,medical_officers,level_4,2,0.1,0.0,78.5,0,2,2,0
+Tana River,nursing,level_4,12,0.4,14.3,84.8,2,12,14,2
+Tana River,clinical_officers,level_4,4,0.1,0.0,88.9,0,4,4,0
+Tana River,pharmacists,level_4,1,0.0,0.0,85.0,0,1,1,0
+Tana River,laboratory,level_4,1,0.0,50.0,73.4,1,1,2,1
+Tana River,radiology,level_4,1,0.0,0.0,80.9,0,1,1,0
+Tana River,medical_officers,level_5,4,0.1,20.0,82.1,1,4,5,1
+Tana River,nursing,level_5,18,0.6,25.0,71.4,6,18,24,6
+Tana River,clinical_officers,level_5,6,0.2,25.0,75.4,2,6,8,2
+Tana River,pharmacists,level_5,2,0.1,0.0,84.3,0,2,2,0
+Tana River,laboratory,level_5,3,0.1,25.0,72.9,1,3,4,1
+Tana River,radiology,level_5,2,0.1,0.0,80.2,0,2,2,0
+Tana River,medical_officers,level_6,6,0.2,14.3,87.1,1,6,7,1
+Tana River,nursing,level_6,40,1.3,30.2,66.8,16,37,53,16
+Tana River,clinical_officers,level_6,9,0.3,30.8,73.8,4,9,13,4
+Tana River,pharmacists,level_6,3,0.1,25.0,84.4,1,3,4,1
+Tana River,laboratory,level_6,7,0.2,12.5,82.6,1,7,8,1
+Tana River,radiology,level_6,6,0.2,0.0,90.2,0,6,6,0
+Tharaka Nithi,medical_officers,level_2,1,0.0,0.0,79.8,0,1,1,0
+Tharaka Nithi,nursing,level_2,4,0.1,20.0,81.0,1,4,5,1
+Tharaka Nithi,clinical_officers,level_2,1,0.0,0.0,55.4,0,1,1,0
+Tharaka Nithi,pharmacists,level_2,1,0.0,0.0,73.9,0,1,1,0
+Tharaka Nithi,laboratory,level_2,1,0.0,0.0,83.8,0,1,1,0
+Tharaka Nithi,radiology,level_2,1,0.0,0.0,62.6,0,1,1,0
+Tharaka Nithi,medical_officers,level_3,1,0.0,50.0,57.8,1,1,2,1
+Tharaka Nithi,nursing,level_3,10,0.2,30.8,70.2,4,9,13,4
+Tharaka Nithi,clinical_officers,level_3,2,0.0,33.3,68.0,1,2,3,1
+Tharaka Nithi,pharmacists,level_3,1,0.0,0.0,89.4,0,1,1,0
+Tharaka Nithi,laboratory,level_3,1,0.0,50.0,60.8,1,1,2,1
+Tharaka Nithi,radiology,level_3,1,0.0,0.0,79.5,0,1,1,0
+Tharaka Nithi,medical_officers,level_4,3,0.1,40.0,54.1,2,3,5,2
+Tharaka Nithi,nursing,level_4,18,0.4,29.2,71.0,7,17,24,7
+Tharaka Nithi,clinical_officers,level_4,6,0.1,25.0,69.4,2,6,8,2
+Tharaka Nithi,pharmacists,level_4,2,0.0,0.0,94.6,0,2,2,0
+Tharaka Nithi,laboratory,level_4,2,0.0,50.0,59.8,2,2,4,2
+Tharaka Nithi,radiology,level_4,1,0.0,50.0,69.3,1,1,2,1
+Tharaka Nithi,medical_officers,level_5,5,0.1,33.3,64.9,3,6,9,3
+Tharaka Nithi,nursing,level_5,40,0.9,2.6,93.7,1,38,39,1
+Tharaka Nithi,clinical_officers,level_5,14,0.3,6.7,92.9,1,14,15,1
+Tharaka Nithi,pharmacists,level_5,3,0.1,40.0,58.6,2,3,5,2
+Tharaka Nithi,laboratory,level_5,5,0.1,28.6,75.4,2,5,7,2
+Tharaka Nithi,radiology,level_5,4,0.1,20.0,72.5,1,4,5,1
+Tharaka Nithi,medical_officers,level_6,12,0.3,7.7,87.7,1,12,13,1
+Tharaka Nithi,nursing,level_6,78,1.8,10.2,94.1,9,79,88,9
+Tharaka Nithi,clinical_officers,level_6,22,0.5,8.7,90.9,2,21,23,2
+Tharaka Nithi,pharmacists,level_6,7,0.2,12.5,83.8,1,7,8,1
+Tharaka Nithi,laboratory,level_6,11,0.2,8.3,83.8,1,11,12,1
+Tharaka Nithi,radiology,level_6,8,0.2,0.0,100.0,0,8,8,0
+Trans Nzoia,medical_officers,level_2,1,0.0,50.0,69.8,1,1,2,1
+Trans Nzoia,nursing,level_2,7,0.1,22.2,76.2,2,7,9,2
+Trans Nzoia,clinical_officers,level_2,3,0.0,0.0,82.8,0,3,3,0
+Trans Nzoia,pharmacists,level_2,1,0.0,0.0,85.3,0,1,1,0
+Trans Nzoia,laboratory,level_2,2,0.0,0.0,83.9,0,2,2,0
+Trans Nzoia,radiology,level_2,1,0.0,0.0,80.9,0,1,1,0
+Trans Nzoia,medical_officers,level_3,3,0.0,0.0,78.7,0,3,3,0
+Trans Nzoia,nursing,level_3,18,0.2,15.8,81.4,3,16,19,3
+Trans Nzoia,clinical_officers,level_3,3,0.0,25.0,68.4,1,3,4,1
+Trans Nzoia,pharmacists,level_3,1,0.0,0.0,59.5,0,1,1,0
+Trans Nzoia,laboratory,level_3,3,0.0,0.0,94.4,0,3,3,0
+Trans Nzoia,radiology,level_3,1,0.0,50.0,52.4,1,1,2,1
+Trans Nzoia,medical_officers,level_4,6,0.1,14.3,85.5,1,6,7,1
+Trans Nzoia,nursing,level_4,29,0.3,21.6,80.4,8,29,37,8
+Trans Nzoia,clinical_officers,level_4,10,0.1,16.7,82.3,2,10,12,2
+Trans Nzoia,pharmacists,level_4,4,0.0,0.0,88.5,0,4,4,0
+Trans Nzoia,laboratory,level_4,3,0.0,40.0,64.7,2,3,5,2
+Trans Nzoia,radiology,level_4,4,0.0,0.0,83.6,0,4,4,0
+Trans Nzoia,medical_officers,level_5,10,0.1,35.7,64.6,5,9,14,5
+Trans Nzoia,nursing,level_5,59,0.6,29.1,67.7,23,56,79,23
+Trans Nzoia,clinical_officers,level_5,14,0.1,26.3,77.3,5,14,19,5
+Trans Nzoia,pharmacists,level_5,7,0.1,0.0,98.8,0,8,8,0
+Trans Nzoia,laboratory,level_5,6,0.1,36.4,65.3,4,7,11,4
+Trans Nzoia,radiology,level_5,8,0.1,12.5,77.3,1,7,8,1
+Trans Nzoia,medical_officers,level_6,25,0.3,7.4,88.8,2,25,27,2
+Trans Nzoia,nursing,level_6,109,1.1,15.7,81.4,19,102,121,19
+Trans Nzoia,clinical_officers,level_6,41,0.4,14.6,88.6,7,41,48,7
+Trans Nzoia,pharmacists,level_6,12,0.1,18.8,81.9,3,13,16,3
+Trans Nzoia,laboratory,level_6,18,0.2,34.6,59.8,9,17,26,9
+Trans Nzoia,radiology,level_6,15,0.2,22.2,80.9,4,14,18,4
+Turkana,medical_officers,level_2,1,0.0,50.0,63.8,1,1,2,1
+Turkana,nursing,level_2,9,0.1,9.1,92.1,1,10,11,1
+Turkana,clinical_officers,level_2,4,0.0,0.0,88.5,0,4,4,0
+Turkana,pharmacists,level_2,1,0.0,0.0,86.6,0,1,1,0
+Turkana,laboratory,level_2,1,0.0,50.0,66.9,1,1,2,1
+Turkana,radiology,level_2,1,0.0,0.0,63.1,0,1,1,0
+Turkana,medical_officers,level_3,5,0.1,0.0,97.1,0,5,5,0
+Turkana,nursing,level_3,19,0.2,25.9,75.8,7,20,27,7
+Turkana,clinical_officers,level_3,6,0.1,14.3,87.1,1,6,7,1
+Turkana,pharmacists,level_3,1,0.0,50.0,70.0,1,1,2,1
+Turkana,laboratory,level_3,2,0.0,33.3,61.5,1,2,3,1
+Turkana,radiology,level_3,2,0.0,33.3,56.2,1,2,3,1
+Turkana,medical_officers,level_4,7,0.1,11.1,84.9,1,8,9,1
+Turkana,nursing,level_4,32,0.3,20.0,77.9,8,32,40,8
+Turkana,clinical_officers,level_4,10,0.1,8.3,93.4,1,11,12,1
+Turkana,pharmacists,level_4,4,0.0,20.0,77.4,1,4,5,1
+Turkana,laboratory,level_4,5,0.1,37.5,68.9,3,5,8,3
+Turkana,radiology,level_4,4,0.0,33.3,57.2,2,4,6,2
+Turkana,medical_officers,level_5,21,0.2,5.0,95.1,1,19,20,1
+Turkana,nursing,level_5,60,0.6,24.1,75.3,21,66,87,21
+Turkana,clinical_officers,level_5,24,0.3,10.0,88.2,3,27,30,3
+Turkana,pharmacists,level_5,6,0.1,14.3,81.0,1,6,7,1
+Turkana,laboratory,level_5,9,0.1,16.7,83.1,2,10,12,2
+Turkana,radiology,level_5,7,0.1,36.4,66.7,4,7,11,4
+Turkana,medical_officers,level_6,34,0.4,2.9,94.4,1,33,34,1
+Turkana,nursing,level_6,101,1.1,37.7,61.6,57,94,151,57
+Turkana,clinical_officers,level_6,41,0.4,30.0,71.6,18,42,60,18
+Turkana,pharmacists,level_6,17,0.2,5.6,95.9,1,17,18,1
+Turkana,laboratory,level_6,17,0.2,38.5,59.5,10,16,26,10
+Turkana,radiology,level_6,18,0.2,9.5,94.5,2,19,21,2
+Uasin Gishu,medical_officers,level_2,3,0.0,0.0,87.4,0,3,3,0
+Uasin Gishu,nursing,level_2,15,0.1,5.9,94.0,1,16,17,1
+Uasin Gishu,clinical_officers,level_2,6,0.0,0.0,97.6,0,6,6,0
+Uasin Gishu,pharmacists,level_2,2,0.0,0.0,88.9,0,2,2,0
+Uasin Gishu,laboratory,level_2,2,0.0,0.0,76.5,0,2,2,0
+Uasin Gishu,radiology,level_2,1,0.0,50.0,56.9,1,1,2,1
+Uasin Gishu,medical_officers,level_3,4,0.0,33.3,72.2,2,4,6,2
+Uasin Gishu,nursing,level_3,27,0.2,32.4,64.4,12,25,37,12
+Uasin Gishu,clinical_officers,level_3,10,0.1,8.3,91.7,1,11,12,1
+Uasin Gishu,pharmacists,level_3,2,0.0,33.3,77.0,1,2,3,1
+Uasin Gishu,laboratory,level_3,4,0.0,20.0,87.5,1,4,5,1
+Uasin Gishu,radiology,level_3,2,0.0,33.3,70.0,1,2,3,1
+Uasin Gishu,medical_officers,level_4,8,0.1,33.3,68.1,4,8,12,4
+Uasin Gishu,nursing,level_4,57,0.4,24.7,72.7,19,58,77,19
+Uasin Gishu,clinical_officers,level_4,16,0.1,21.1,75.6,4,15,19,4
+Uasin Gishu,pharmacists,level_4,5,0.0,28.6,73.2,2,5,7,2
+Uasin Gishu,laboratory,level_4,11,0.1,0.0,94.6,0,11,11,0
+Uasin Gishu,radiology,level_4,5,0.0,28.6,61.5,2,5,7,2
+Uasin Gishu,medical_officers,level_5,17,0.1,34.6,66.5,9,17,26,9
+Uasin Gishu,nursing,level_5,116,0.9,22.9,74.7,33,111,144,33
+Uasin Gishu,clinical_officers,level_5,31,0.2,26.7,76.1,12,33,45,12
+Uasin Gishu,pharmacists,level_5,9,0.1,18.2,76.6,2,9,11,2
+Uasin Gishu,laboratory,level_5,12,0.1,33.3,60.5,6,12,18,6
+Uasin Gishu,radiology,level_5,9,0.1,16.7,87.2,2,10,12,2
+Uasin Gishu,medical_officers,level_6,45,0.3,2.2,100.0,1,44,45,1
+Uasin Gishu,nursing,level_6,229,1.8,17.7,85.3,51,237,288,51
+Uasin Gishu,clinical_officers,level_6,46,0.4,35.1,63.3,26,48,74,26
+Uasin Gishu,pharmacists,level_6,22,0.2,14.8,88.3,4,23,27,4
+Uasin Gishu,laboratory,level_6,29,0.2,18.2,85.3,6,27,33,6
+Uasin Gishu,radiology,level_6,18,0.1,20.8,73.8,5,19,24,5
+Vihiga,medical_officers,level_2,1,0.0,0.0,96.9,0,1,1,0
+Vihiga,nursing,level_2,4,0.1,33.3,70.5,2,4,6,2
+Vihiga,clinical_officers,level_2,1,0.0,0.0,94.3,0,1,1,0
+Vihiga,pharmacists,level_2,1,0.0,0.0,85.7,0,1,1,0
+Vihiga,laboratory,level_2,1,0.0,0.0,74.9,0,1,1,0
+Vihiga,radiology,level_2,1,0.0,0.0,62.5,0,1,1,0
+Vihiga,medical_officers,level_3,1,0.0,50.0,68.6,1,1,2,1
+Vihiga,nursing,level_3,6,0.1,40.0,59.7,4,6,10,4
+Vihiga,clinical_officers,level_3,3,0.1,0.0,88.8,0,3,3,0
+Vihiga,pharmacists,level_3,1,0.0,0.0,68.9,0,1,1,0
+Vihiga,laboratory,level_3,2,0.0,0.0,86.0,0,2,2,0
+Vihiga,radiology,level_3,1,0.0,0.0,96.0,0,1,1,0
+Vihiga,medical_officers,level_4,4,0.1,20.0,73.6,1,4,5,1
+Vihiga,nursing,level_4,16,0.3,19.0,77.3,4,17,21,4
+Vihiga,clinical_officers,level_4,4,0.1,33.3,65.2,2,4,6,2
+Vihiga,pharmacists,level_4,2,0.0,0.0,92.2,0,2,2,0
+Vihiga,laboratory,level_4,2,0.0,33.3,54.6,1,2,3,1
+Vihiga,radiology,level_4,2,0.0,33.3,75.1,1,2,3,1
+Vihiga,medical_officers,level_5,6,0.1,30.0,64.9,3,7,10,3
+Vihiga,nursing,level_5,43,0.7,22.0,77.4,11,39,50,11
+Vihiga,clinical_officers,level_5,10,0.2,23.1,72.0,3,10,13,3
+Vihiga,pharmacists,level_5,3,0.1,0.0,89.8,0,3,3,0
+Vihiga,laboratory,level_5,5,0.1,28.6,70.7,2,5,7,2
+Vihiga,radiology,level_5,4,0.1,20.0,73.2,1,4,5,1
+Vihiga,medical_officers,level_6,14,0.2,31.6,68.1,6,13,19,6
+Vihiga,nursing,level_6,110,1.9,1.9,94.4,2,101,103,2
+Vihiga,clinical_officers,level_6,19,0.3,30.8,66.2,8,18,26,8
+Vihiga,pharmacists,level_6,6,0.1,33.3,67.9,3,6,9,3
+Vihiga,laboratory,level_6,10,0.2,16.7,80.1,2,10,12,2
+Vihiga,radiology,level_6,8,0.1,33.3,60.8,4,8,12,4
+Wajir,medical_officers,level_2,2,0.0,33.3,59.4,1,2,3,1
+Wajir,nursing,level_2,9,0.1,23.1,76.0,3,10,13,3
+Wajir,clinical_officers,level_2,4,0.0,0.0,92.0,0,4,4,0
+Wajir,pharmacists,level_2,1,0.0,50.0,55.7,1,1,2,1
+Wajir,laboratory,level_2,2,0.0,0.0,80.7,0,2,2,0
+Wajir,radiology,level_2,1,0.0,50.0,56.5,1,1,2,1
+Wajir,medical_officers,level_3,7,0.1,14.3,88.4,1,6,7,1
+Wajir,nursing,level_3,25,0.3,20.7,75.3,6,23,29,6
+Wajir,clinical_officers,level_3,6,0.1,12.5,80.3,1,7,8,1
+Wajir,pharmacists,level_3,3,0.0,0.0,88.2,0,3,3,0
+Wajir,laboratory,level_3,3,0.0,25.0,68.2,1,3,4,1
+Wajir,radiology,level_3,2,0.0,50.0,62.0,2,2,4,2
+Wajir,medical_officers,level_4,5,0.1,44.4,54.5,4,5,9,4
+Wajir,nursing,level_4,54,0.6,20.3,76.9,14,55,69,14
+Wajir,clinical_officers,level_4,12,0.1,42.1,55.3,8,11,19,8
+Wajir,pharmacists,level_4,7,0.1,14.3,88.1,1,6,7,1
+Wajir,laboratory,level_4,8,0.1,11.1,84.4,1,8,9,1
+Wajir,radiology,level_4,7,0.1,12.5,92.9,1,7,8,1
+Wajir,medical_officers,level_5,21,0.2,17.4,83.3,4,19,23,4
+Wajir,nursing,level_5,102,1.2,27.2,72.4,41,110,151,41
+Wajir,clinical_officers,level_5,27,0.3,19.4,84.0,6,25,31,6
+Wajir,pharmacists,level_5,10,0.1,10.0,90.2,1,9,10,1
+Wajir,laboratory,level_5,9,0.1,43.8,57.6,7,9,16,7
+Wajir,radiology,level_5,10,0.1,33.3,65.1,5,10,15,5
+Wajir,medical_officers,level_6,50,0.6,2.0,91.4,1,50,51,1
+Wajir,nursing,level_6,226,2.7,13.8,84.2,37,232,269,37
+Wajir,clinical_officers,level_6,41,0.5,36.5,66.1,23,40,63,23
+Wajir,pharmacists,level_6,18,0.2,13.6,90.1,3,19,22,3
+Wajir,laboratory,level_6,29,0.3,13.9,83.9,5,31,36,5
+Wajir,radiology,level_6,17,0.2,36.0,62.0,9,16,25,9
+West Pokot,medical_officers,level_2,1,0.0,0.0,59.6,0,1,1,0
+West Pokot,nursing,level_2,5,0.1,16.7,89.6,1,5,6,1
+West Pokot,clinical_officers,level_2,1,0.0,50.0,60.2,1,1,2,1
+West Pokot,pharmacists,level_2,1,0.0,0.0,79.9,0,1,1,0
+West Pokot,laboratory,level_2,1,0.0,0.0,76.5,0,1,1,0
+West Pokot,radiology,level_2,1,0.0,0.0,74.0,0,1,1,0
+West Pokot,medical_officers,level_3,1,0.0,50.0,70.2,1,1,2,1
+West Pokot,nursing,level_3,12,0.2,7.7,91.8,1,12,13,1
+West Pokot,clinical_officers,level_3,3,0.0,25.0,72.1,1,3,4,1
+West Pokot,pharmacists,level_3,1,0.0,0.0,61.8,0,1,1,0
+West Pokot,laboratory,level_3,1,0.0,50.0,62.5,1,1,2,1
+West Pokot,radiology,level_3,1,0.0,0.0,67.5,0,1,1,0
+West Pokot,medical_officers,level_4,3,0.0,40.0,64.4,2,3,5,2
+West Pokot,nursing,level_4,22,0.3,12.5,83.9,3,21,24,3
+West Pokot,clinical_officers,level_4,7,0.1,11.1,87.0,1,8,9,1
+West Pokot,pharmacists,level_4,2,0.0,0.0,83.2,0,2,2,0
+West Pokot,laboratory,level_4,3,0.0,25.0,73.5,1,3,4,1
+West Pokot,radiology,level_4,2,0.0,33.3,68.5,1,2,3,1
+West Pokot,medical_officers,level_5,7,0.1,11.1,87.6,1,8,9,1
+West Pokot,nursing,level_5,41,0.7,39.7,57.1,25,38,63,25
+West Pokot,clinical_officers,level_5,12,0.2,25.0,77.3,4,12,16,4
+West Pokot,pharmacists,level_5,3,0.0,40.0,65.2,2,3,5,2
+West Pokot,laboratory,level_5,6,0.1,25.0,77.6,2,6,8,2
+West Pokot,radiology,level_5,4,0.1,42.9,61.4,3,4,7,3
+West Pokot,medical_officers,level_6,13,0.2,36.8,60.6,7,12,19,7
+West Pokot,nursing,level_6,112,1.8,7.6,93.6,9,109,118,9
+West Pokot,clinical_officers,level_6,27,0.4,29.7,70.7,11,26,37,11
+West Pokot,pharmacists,level_6,6,0.1,30.0,66.0,3,7,10,3
+West Pokot,laboratory,level_6,12,0.2,25.0,73.3,4,12,16,4
+West Pokot,radiology,level_6,9,0.1,33.3,65.7,4,8,12,4
