@@ -11,7 +11,7 @@ infrastructureTabServer <- function(id, infra_data, county_list, facility_levels
       data <- infra_data
 
       # Filter by selected category
-      if (!is.null(input$selected_infra_category)) {
+      if (!is.null(input$selected_infra_category) && length(input$selected_infra_category) > 0) {
         data <- data %>% filter(infrastructure_category == input$selected_infra_category)
       }
 
@@ -21,12 +21,12 @@ infrastructureTabServer <- function(id, infra_data, county_list, facility_levels
       }
 
       # Filter by level
-      if (!is.null(input$level_filter) && input$level_filter != "All Levels") {
+      if (isTRUE(input$level_filter != "All Levels")) {
         data <- data %>% filter(facility_level == input$level_filter)
       }
 
       # Filter by county
-      if (!is.null(input$county_filter) && input$county_filter != "All Counties") {
+      if (isTRUE(input$county_filter != "All Counties")) {
         data <- data %>% filter(county == input$county_filter)
       }
 

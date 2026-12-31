@@ -18,10 +18,10 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
     # Filter data based on selections
     filtered_data <- reactive({
       data <- census_data
-      if (!is.null(input$select_county) && input$select_county != "All") {
+      if (isTRUE(input$select_county != "All")) {
         data <- data %>% filter(county == input$select_county)
       }
-      if (!is.null(input$facility_level) && input$facility_level != "All") {
+      if (isTRUE(input$facility_level != "All")) {
         data <- data %>% filter(level == input$facility_level)
       }
       data
@@ -87,10 +87,10 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
     # County Zoomed Map
     output$county_map <- renderLeaflet({
       county_data <- census_data
-      if (!is.null(input$select_county) && input$select_county != "All") {
+      if (isTRUE(input$select_county != "All")) {
         county_data <- county_data %>% filter(county == input$select_county)
       }
-      if (!is.null(input$select_owner)) {
+      if (!is.null(input$select_owner) && length(input$select_owner) > 0) {
         county_data <- county_data %>% filter(ownership %in% input$select_owner)
       }
 

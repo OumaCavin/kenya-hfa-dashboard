@@ -11,7 +11,7 @@ healthServicesTabServer <- function(id, health_services_data, county_list, facil
       data <- health_services_data
 
       # Filter by selected service
-      if (!is.null(input$selected_service)) {
+      if (!is.null(input$selected_service) && length(input$selected_service) > 0) {
         data <- data %>% filter(service_category == input$selected_service)
       }
 
@@ -21,12 +21,12 @@ healthServicesTabServer <- function(id, health_services_data, county_list, facil
       }
 
       # Filter by level
-      if (!is.null(input$level_filter) && input$level_filter != "All Levels") {
+      if (isTRUE(input$level_filter != "All Levels")) {
         data <- data %>% filter(facility_level == input$level_filter)
       }
 
       # Filter by county
-      if (!is.null(input$county_filter) && input$county_filter != "All Counties") {
+      if (isTRUE(input$county_filter != "All Counties")) {
         data <- data %>% filter(county == input$county_filter)
       }
 

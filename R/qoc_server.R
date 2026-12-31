@@ -13,13 +13,13 @@ qocTabServer <- function(id, qoc_data, county_list, quality_indicators) {
     # Filter data based on selections
     filtered_data <- reactive({
       data <- qoc_data
-      if (!is.null(input$summary_county) && input$summary_county != "All") {
+      if (isTRUE(input$summary_county != "All")) {
         data <- data %>% filter(county == input$summary_county)
       }
-      if (!is.null(input$summary_ownership) && input$summary_ownership != "All") {
+      if (isTRUE(input$summary_ownership != "All")) {
         data <- data %>% filter(ownership == input$summary_ownership)
       }
-      if (!is.null(input$summary_level) && input$summary_level != "All") {
+      if (isTRUE(input$summary_level != "All")) {
         data <- data %>% filter(level == input$summary_level)
       }
       data
