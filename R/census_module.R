@@ -473,5 +473,4 @@ censusTabUI <- function(id) {
         )
       )
     )
-  )
 }
