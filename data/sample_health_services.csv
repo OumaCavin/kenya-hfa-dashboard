@@ -102,4 +102,4 @@ facility_id,facility_name,county,owner,facility_level,lat,lon,service_category,s
 97,Sigawa Mission Hospital,Homa Bay,Faith Based,Level 3,-0.5300,34.4500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,60
 98,Lwala Community Hospital,Rangwe,Faith Based,Level 3,-0.4300,34.5000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,50
 99,Miguta Health Centre,Kisumu,Government,Level 2,-0.1000,34.8000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,30
-100,Kend被我 Health Centre,Nairobi,NGO,Level 2,-1.3200,36.8500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,25
+100,Kangemi Health Centre,Nairobi,NGO,Level 2,-1.3200,36.8500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,25
