@@ -49,8 +49,7 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
           lat = ~latitude,
           radius = 3,
           color = "#333333",
-          fillOpacity = 0.6,
-          clusterOptions = markerClusterOptions()
+          fillOpacity = 0.6
         )
     })
 
@@ -59,23 +58,28 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
       req(input$select_owner)
       facilities <- census_data %>% filter(ownership %in% input$select_owner)
       colors <- c(
-        "Government" = "#2E86AB",
+        "Public" = "#2E86AB",
         "Private" = "#2E7D32",
         "FBO" = "#7B1FA2",
         "NGO" = "#C73E1D"
       )
-      leaflet() %>%
+      map <- leaflet() %>%
         addTiles() %>%
-        setView(lng = 37.9062, lat = -0.0236, zoom = 6) %>%
-        addCircleMarkers(
-          data = facilities,
-          lng = ~longitude,
-          lat = ~latitude,
-          radius = 4,
-          color = colors[facilities$ownership],
-          fillOpacity = 0.7,
-          clusterOptions = markerClusterOptions()
-        ) %>%
+        setView(lng = 37.9062, lat = -0.0236, zoom = 6)
+
+      if (nrow(facilities) > 0) {
+        map <- map %>%
+          addCircleMarkers(
+            data = facilities,
+            lng = ~longitude,
+            lat = ~latitude,
+            radius = 4,
+            color = colors[facilities$ownership],
+            fillOpacity = 0.7
+          )
+      }
+
+      map %>%
         addLegend(
           position = "bottomright",
           colors = unname(colors),
@@ -94,20 +98,28 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
         county_data <- county_data %>% filter(ownership %in% input$select_owner)
       }
 
-      leaflet() %>%
+      # Keep a valid centre point even when the current filters match nothing
+      center_lng <- if (nrow(county_data) > 0) mean(county_data$longitude, na.rm = TRUE) else 37.9062
+      center_lat <- if (nrow(county_data) > 0) mean(county_data$latitude, na.rm = TRUE) else -0.0236
+
+      map <- leaflet() %>%
         addTiles() %>%
-        setView(lng = mean(county_data$longitude, na.rm = TRUE),
-                lat = mean(county_data$latitude, na.rm = TRUE),
-                zoom = 10) %>%
-        addCircleMarkers(
-          data = county_data,
-          lng = ~longitude,
-          lat = ~latitude,
-          radius = 5,
-          color = "#2E86AB",
-          fillOpacity = 0.8,
-          popup = ~paste(facility_name, "<br>", county, "<br>", ownership)
-        )
+        setView(lng = center_lng, lat = center_lat, zoom = 10)
+
+      if (nrow(county_data) > 0) {
+        map <- map %>%
+          addCircleMarkers(
+            data = county_data,
+            lng = ~longitude,
+            lat = ~latitude,
+            radius = 5,
+            color = "#2E86AB",
+            fillOpacity = 0.8,
+            popup = ~paste(facility_name, "<br>", county, "<br>", ownership)
+          )
+      }
+
+      map
     })
 
     # Total Facilities by County Chart
@@ -129,7 +141,8 @@ censusTabServer <- function(id, census_data, county_list, facility_types) {
     output$ownership_county_chart <- renderPlotly({
       county_ownership <- census_data %>%
         count(county, ownership, wt = 1) %>%
-        filter(ownership %in% c("Government", "Private", "FBO", "NGO"))
+        filter(ownership %in% c("Public", "Private", "FBO", "NGO")) %>%
+        mutate(ownership = recode(ownership, "Public" = "Government"))
 
       plot_ly(county_ownership, x = ~reorder(county, n), y = ~n, color = ~ownership,
               type = "bar", colors = c("#2E86AB", "#2E7D32", "#7B1FA2", "#C73E1D")) %>%
