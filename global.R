@@ -11,6 +11,7 @@ library(DT)
 library(ggplot2)
 library(leaflet)
 library(leaflet.plugins)
+library(shinyWidgets)
 
 # Application configuration
 app_config <- list(

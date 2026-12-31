@@ -15,6 +15,7 @@ install.packages(c(
   "plotly",     # Interactive charts
   "leaflet",    # Interactive maps
   "leaflet.plugins", # Map plugins (marker clustering)
+  "shinyWidgets", # Toggle-style filter buttons
   "DT"          # Interactive data tables
 ))
 
